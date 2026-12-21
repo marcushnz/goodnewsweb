@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Real, sourced good news, Aotearoa New Zealand first, with fresh editions every three days: health, environment, science, community and sport.">
+<meta property="og:title" content="Good News Web">
+<meta property="og:description" content="Real, sourced good news, with fresh editions every three days.">
+<meta property="og:url" content="https://goodnewsweb.com/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://goodnewsweb.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='26' fill='%23ffb020'/%3E%3Cg stroke='%23ffb020' stroke-width='8' stroke-linecap='round'%3E%3Cpath d='M50 6v12M50 82v12M6 50h12M82 50h12M19 19l8 8M73 73l8 8M19 81l8-8M73 27l8-8'/%3E%3C/g%3E%3C/svg%3E">
+<title>Good News Web</title>
+<meta name="claude:search" content="Good News Web: a good-news website published in fresh editions every three days, covering world health, environment, science and community news with a dedicated Aotearoa New Zealand section. Readers pick an edition, can sign up for email editions,, filter by category, and swipe a rotating carousel of sourced stories that link to the original reporting. Bright sunrise-yellow design with colour-coded cards, like a positive news digest.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#15130d);--ink:light-dark(#1d1a14,#f6f1e4);--soft:light-dark(#5b5446,#bdb4a0);--sun:light-dark(#ffcf3f,#3a2f0a);--sunInk:light-dark(#1d1a14,#ffe28a);--card:light-dark(#ffffff,#211e16);--line:light-dark(#ece4cf,#363022);--coral:#ff5a3c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sun);color:var(--sunInk);position:relative;overflow:hidden}
+header .wrap:not(.eds){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;padding-top:28px;padding-bottom:20px;position:relative;z-index:1}
+header h1{font-size:clamp(34px,6vw,52px)}
+header p{margin:6px 0 0;max-width:56ch;font-size:17px}
+.sunart{position:absolute;right:-60px;top:-70px;width:300px;height:300px;opacity:.9;pointer-events:none}
+#stamp{font-size:14px;font-weight:600;text-align:end}
+.eds,header .eds{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:18px;position:relative;z-index:1}
+.eds::-webkit-scrollbar{display:none}
+.ed{flex:none;min-height:44px;padding:6px 16px;border-radius:14px;border:2px solid rgba(29,26,20,.25);background:transparent;color:var(--sunInk);text-align:start;line-height:1.2}
+.ed b{display:block;font-size:15px}
+.ed small{font-size:13px;opacity:.8}
+.ed[aria-pressed=true]{background:#1d1a14;color:#ffcf3f;border-color:#1d1a14}
+@media(max-width:600px){header .wrap:not(.eds){grid-template-columns:1fr}#stamp{text-align:start}.sunart{width:220px;height:220px;right:-70px;top:-80px}}
+</style>
+<header>
+  <svg class="sunart" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="#ff8a3c" opacity=".55"><circle cx="100" cy="100" r="46"/></g>
+    <g stroke="#ff8a3c" stroke-width="7" stroke-linecap="round" opacity=".45">
+      <line x1="100" y1="20" x2="100" y2="38"/><line x1="100" y1="162" x2="100" y2="180"/>
+      <line x1="20" y1="100" x2="38" y2="100"/><line x1="162" y1="100" x2="180" y2="100"/>
+      <line x1="43" y1="43" x2="56" y2="56"/><line x1="144" y1="144" x2="157" y2="157"/>
+      <line x1="43" y1="157" x2="56" y2="144"/><line x1="144" y1="56" x2="157" y2="43"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <h1>Good News Web</h1>
+      <p>Real, sourced stories about things going right around the world, with a section just for Aotearoa New Zealand. Gathered and summarised by Claude.</p>
+    </div>
+    <div id="stamp">A new edition every 3 days</div>
+  </div>
+  <nav class="wrap eds" id="eds" aria-label="Editions"></nav>
+</header>
+
+<style>
+.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--ink))}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sep{flex:none;width:2px;background:var(--line);margin:8px 2px}
+#edsum{font-size:14px;color:var(--soft);margin:6px 0 0}
+</style>
+<nav class="wrap" aria-label="Filters"><div class="chips" id="chips"></div><p id="edsum"></p></nav>
+
+<style>
+.stage{position:relative;padding-block:10px 8px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;gap:16px;scrollbar-width:none;border-radius:22px}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;background:var(--c);color:#fff;border-radius:22px;padding:clamp(22px,4vw,44px);min-height:min(56vh,440px);display:grid;grid-template-rows:auto 1fr auto;gap:18px;position:relative;overflow:hidden}
+.slide::after{content:"";position:absolute;right:-80px;bottom:-80px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.12)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.slide .tag{font-weight:700;font-size:14px;background:rgba(255,255,255,.2);padding:6px 12px;border-radius:999px}
+.slide .tag.nz{background:#fff;color:#1d1a14}
+.slide h2{font-size:clamp(28px,4.4vw,46px);max-width:22ch;margin-bottom:14px}
+.slide p{margin:0;max-width:62ch;font-size:17px;opacity:.95}
+.slide .meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:14px;position:relative;z-index:1}
+.slide .meta a{background:#fff;color:#1d1a14;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.empty{padding:40px 0;color:var(--soft)}
+.controls{display:flex;align-items:center;gap:10px;margin-top:14px}
+.controls button{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:18px;flex:none}
+.bar{flex:1;height:6px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--coral)}
+#count{font-size:14px;font-weight:600;color:var(--soft);min-width:48px;text-align:end}
+</style>
+<section class="wrap stage" aria-roledescription="carousel" aria-label="Featured good news">
+  <div class="track" id="track" tabindex="0"></div>
+  <div class="controls">
+    <button id="prev" aria-label="Previous story">&#8592;</button>
+    <button id="play" aria-label="Pause rotation">&#10074;&#10074;</button>
+    <button id="next" aria-label="Next story">&#8594;</button>
+    <div class="bar" aria-hidden="true"><span id="prog"></span></div>
+    <div id="count"></div>
+  </div>
+</section>
+
+
+<style>
+.promo{padding-block:30px 6px}
+.book{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;background:#1f3d2b;color:#f5ecd2;border-radius:20px;padding:clamp(18px,3vw,28px)}
+.cover{width:92px;aspect-ratio:2/3;border-radius:4px 8px 8px 4px;background:linear-gradient(90deg,#16301f 0 8%,#24563a 8%);box-shadow:4px 6px 0 rgba(0,0,0,.25);display:flex;flex-direction:column;justify-content:space-between;padding:10px 8px;color:#e8c766;font-family:"Young Serif",Georgia,serif}
+.cover b{font-size:15px;line-height:1.05}.cover small{font-size:8px;color:#f5ecd2;font-family:Figtree,sans-serif}
+.book .lbl{font-size:13px;font-weight:700;color:#e8c766;margin:0}
+.book h3{font-size:clamp(21px,2.6vw,27px);margin:4px 0 6px;color:#fff}
+.book p{margin:0 0 12px;max-width:60ch;font-size:15px}
+.book a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:#e8c766;color:#1f3d2b;font-weight:700;text-decoration:none}
+.book .also{font-size:13px;opacity:.85;margin:10px 0 0}
+@media(max-width:520px){.book{grid-template-columns:1fr}.cover{width:78px}}
+</style>
+<section class="wrap promo" aria-label="From the founder">
+  <div class="book">
+    <div class="cover" aria-hidden="true"><b>The Food Fix</b><small>Dr Marcus Hawkins</small></div>
+    <div>
+      <p class="lbl">From the founder of Good News Web</p>
+      <h3>The Food Fix: Why Carbohydrates Are Making Us Sick and How to Change That</h3>
+      <p>Auckland GP Dr Marcus Hawkins on what he's learned helping patients improve their metabolic health by eating fewer carbohydrates.</p>
+      <a href="https://www.amazon.com/dp/B0GYDXXVQC" target="_blank" rel="noopener">See it on Amazon &#8599;</a>
+      <p class="also">Also on Kobo, Audible and Spotify.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.all{padding-block:34px 10px}
+.all h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card .k{font-size:13px;font-weight:700;color:var(--c);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.card .k i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.card .k em{font-style:normal;color:var(--soft);font-weight:600}
+.card .k .nz{background:var(--sun);color:var(--sunInk);padding:1px 8px;border-radius:999px}
+.card h3{font-size:20px}
+.card p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.card a{font-weight:700;font-size:14px;text-decoration-color:var(--coral);text-underline-offset:3px;padding:6px 0}
+.card button{all:unset;cursor:pointer;font-size:14px;font-weight:600;color:var(--soft)}
+footer{border-top:2px solid var(--line);margin-top:36px;padding-block:22px 40px;font-size:14px;color:var(--soft)}
+footer p{margin:0 0 6px;max-width:75ch}
+</style>
+<style>
+.nzsec{background:light-dark(#fff4cc,#241f0e);border-block:2px solid light-dark(#f3dc8a,#3a3214);margin-top:34px}
+.nzsec .wrap{padding-block:28px 30px}
+.nzhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:16px}
+.nzhead h2{font-size:clamp(26px,3.4vw,34px)}
+.nzhead span{font-size:14px;color:var(--soft)}
+</style>
+<section class="nzsec" id="nzsec" aria-labelledby="nzh">
+  <div class="wrap">
+    <div class="nzhead"><h2 id="nzh">Aotearoa New Zealand</h2><span id="nzsub"></span></div>
+    <div class="grid" id="nzgrid"></div>
+  </div>
+</section>
+<section class="wrap all">
+  <h2 id="allh">Around the world</h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+
+<style>
+.sub{padding-block:30px 0}
+.subbox{background:var(--sun);color:var(--sunInk);border-radius:20px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;align-items:center}
+.subbox h2{font-size:clamp(24px,3vw,32px)}
+.subbox p{margin:6px 0 0}
+.subbox form{display:flex;flex-wrap:wrap;gap:10px}
+.subbox input{flex:1 1 220px;min-height:48px;font:16px Figtree,sans-serif;padding:0 14px;border-radius:12px;border:2px solid rgba(29,26,20,.3);background:#fff;color:#1d1a14}
+.subbox button{min-height:48px;padding:0 20px;border-radius:12px;border:0;background:#1d1a14;color:#ffcf3f;font-weight:700}
+#subnote{font-size:13px;flex-basis:100%;margin:0}
+@media(max-width:700px){.subbox{grid-template-columns:1fr}}
+</style>
+<section class="wrap sub" id="signup" hidden>
+  <div class="subbox">
+    <div><h2>Get each edition by email</h2><p>Free, every few days. No bad news, no spam.</p></div>
+    <form id="subform"><input id="subemail" type="email" required placeholder="you@example.com" aria-label="Email address"><button type="submit">Sign me up</button><p id="subnote"></p></form>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>Every story links to the original reporting. Claude writes the summaries from those sources, so check the source before quoting figures.</p>
+  <p id="foot"></p>
+</footer>
+
+<script>
+{
+const COLORS={"Health":"#d6336c","Environment":"#2b8a3e","Science & Space":"#3b5bdb","Community":"#e8590c","Sport":"#7048e8"};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=d=>{const [y,m,dd]=String(d).split("-").map(Number);return y&&m&&dd?new Date(y,m-1,dd).toLocaleDateString("en-NZ",{day:"numeric",month:"short",year:"numeric"}):String(d)};
+const DWELL=8000;
+// Email sign-up: set this to your newsletter's address (e.g. "https://nobadnews.substack.com") to show the sign-up box.
+const NEWSLETTER_URL="";
+if(NEWSLETTER_URL){$("signup").hidden=false;$("subform").addEventListener("submit",e=>{e.preventDefault();const em=$("subemail").value.trim();if(!em)return;window.open(NEWSLETTER_URL.replace(/\/$/,"")+"/subscribe?email="+encodeURIComponent(em),"_blank","noopener");$("subnote").textContent="Almost done: confirm in the window that opened, then check your inbox.";$("subform").reset()})}
+
+let eds=[],ed=null,list=[],filt="All",idx=0,playing=true,t0=0,hold=false;
+try{filt=localStorage.getItem("gn-filter")||"All"}catch(e){}
+const reg=s=>s.region==="NZ"?"Aotearoa":"World";
+
+function drawEds(){
+  $("eds").innerHTML=eds.map((e,i)=>`<button class="ed" data-id="${esc(e.id)}" aria-pressed="${e===ed}"><b>${i===0?"Latest · ":""}${esc(e.label)}</b><small>${esc(e.covers||"")}</small></button>`).join("");
+}
+function drawChips(){
+  const s=ed?ed.stories:[];
+  const cats=Object.keys(COLORS).filter(c=>s.some(x=>x.cat===c));
+  const opts=["All"].concat(cats);
+  if(!opts.includes(filt))filt="All";
+  const lab={All:"All",NZ:"Aotearoa NZ",World:"World"};
+  const rc=opts.length-cats.length;
+  $("chips").innerHTML=opts.map((c,i)=>(i===rc&&i>0?'<span class="sep" aria-hidden="true"></span>':"")+`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===filt}" style="--c:${COLORS[c]||(c==="NZ"?"#e0a800":"currentColor")}">${c==="All"||c==="World"?"":"<i></i>"}${esc(lab[c]||c)}</button>`).join("");
+}
+function render(){
+  const s=ed?ed.stories.slice():[];
+  s.sort((a,b)=>(a.region==="NZ")-(b.region==="NZ")||String(b.date).localeCompare(String(a.date)));
+  list=filt==="All"?s:s.filter(x=>x.cat===filt);
+  const nz=s.filter(x=>x.region==="NZ").length;
+  $("edsum").textContent=ed?`${s.length} stories · ${s.length-nz} world · ${nz} Aotearoa · covers ${ed.covers||ed.label}`:"";
+  $("track").innerHTML=list.length?list.map((x,i)=>`<article class="slide" style="--c:${COLORS[x.cat]||"#444"}" aria-roledescription="slide" aria-label="${i+1} of ${list.length}">
+    <div class="tags"><span class="tag">${esc(x.cat)}</span><span class="tag${x.region==="NZ"?" nz":""}">${reg(x)}</span></div>
+    <div><h2>${esc(x.title)}</h2><p>${esc(x.summary)}</p></div>
+    <div class="meta"><a href="${esc(x.url)}" target="_blank" rel="noopener">Read at ${esc(x.source)} &#8599;</a><span>${esc(fmt(x.date))}</span></div>
+  </article>`).join(""):'<p class="empty">No stories in this filter for this edition.</p>';
+  const card=x=>{const i=list.indexOf(x);return `<div class="card" style="--c:${COLORS[x.cat]||"#444"}">
+    <span class="k"><i></i>${esc(x.cat)}<em>${esc(fmt(x.date))}</em></span>
+    <h3>${esc(x.title)}</h3><p>${esc(x.summary)}</p>
+    <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} &#8599;</a>
+    <button data-i="${i}">Show in the carousel &#8593;</button></div>`};
+  const nzl=list.filter(x=>x.region==="NZ"),wl=list.filter(x=>x.region!=="NZ");
+  $("nzgrid").innerHTML=nzl.length?nzl.map(card).join(""):'<p class="empty">No Aotearoa stories in this filter for this edition.</p>';
+  $("grid").innerHTML=wl.length?wl.map(card).join(""):'<p class="empty">No world stories in this filter for this edition.</p>';
+  $("nzsub").textContent=ed?`${nzl.length} ${nzl.length===1?"story":"stories"} · ${ed.id.startsWith("highlights")?ed.label:"edition "+ed.label}`:"";
+  $("allh").textContent=`Around the world (${wl.length})`;
+  idx=0;$("track").scrollTo({left:0,behavior:"auto"});count();restart();
+}
+function count(){$("count").textContent=list.length?`${idx+1} / ${list.length}`:""}
+function go(i){
+  if(!list.length)return;
+  idx=(i+list.length)%list.length;
+  const el=$("track").children[idx];
+  $("track").scrollTo({left:el.offsetLeft-$("track").offsetLeft,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
+  count();restart();
+}
+function restart(){t0=performance.now()}
+function tick(now){
+  const p=Math.min(1,(now-t0)/DWELL);
+  $("prog").style.width=p*100+"%";
+  if(playing&&!hold&&p>=1)go(idx+1);
+  if(!playing||hold)t0=now-p*DWELL;
+  requestAnimationFrame(tick);
+}
+function setPlay(v){playing=v;$("play").innerHTML=v?"&#10074;&#10074;":"&#9654;";$("play").setAttribute("aria-label",v?"Pause rotation":"Resume rotation")}
+function pickEd(id){ed=eds.find(e=>e.id===id)||eds[0]||null;drawEds();drawChips();render()}
+
+$("eds").addEventListener("click",e=>{const b=e.target.closest(".ed");if(b)pickEd(b.dataset.id)});
+$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filt=b.dataset.c;try{localStorage.setItem("gn-filter",filt)}catch(x){}drawChips();render()});
+$("prev").addEventListener("click",()=>go(idx-1));
+$("next").addEventListener("click",()=>go(idx+1));
+$("play").addEventListener("click",()=>setPlay(!playing));
+document.querySelector("main,body").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;go(+b.dataset.i);$("track").scrollIntoView({behavior:"smooth",block:"center"})});
+$("track").addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(idx+1)}if(e.key==="ArrowLeft"){e.preventDefault();go(idx-1)}});
+const stage=document.querySelector(".stage");
+stage.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")hold=true});
+stage.addEventListener("pointerleave",()=>hold=false);
+stage.addEventListener("focusin",()=>hold=true);
+stage.addEventListener("focusout",()=>hold=false);
+let st;
+$("track").addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{const tr=$("track"),w=tr.clientWidth+16,i=Math.round(tr.scrollLeft/w);if(i!==idx&&i<list.length){idx=i;count();restart()}},120)},{passive:true});
+document.addEventListener("visibilitychange",()=>{hold=document.hidden});
+addEventListener("claude:export",e=>e.detail.setRows(".all",list.map(x=>({Edition:ed?ed.label:"",Region:reg(x),Category:x.cat,Headline:x.title,Summary:x.summary,Date:x.date,Source:x.source,Link:x.url}))));
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)setPlay(false);
+
+fetch("stories.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  eds=Array.isArray(d.editions)?d.editions:[{id:"all",label:"All",covers:"",stories:d.stories||[]}];
+  $("stamp").textContent=`A new edition every 3 days${d.updated?" · Updated "+fmt(d.updated):""}`;
+  const total=eds.reduce((n,e)=>n+(e.stories||[]).length,0);
+  $("foot").textContent=`${eds.length} editions · ${total} stories so far.`;
+  pickEd(eds[0]&&eds[0].id);requestAnimationFrame(tick);
+}).catch(()=>{$("track").innerHTML='<article class="slide" style="--c:#555"><div class="tags"><span class="tag">Oops</span></div><div><h2>Stories didn\'t load</h2><p>Try refreshing the page.</p></div><div></div></article>'});
+}
+</script>
+</body>
+</html>
