@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Real, sourced good news, Aotearoa New Zealand first, with fresh editions every three days: health, environment, science, community and sport.">
+<meta name="description" content="Real, sourced good news from around the world and Aotearoa New Zealand, with fresh editions every three days: health, environment, science, community and sport.">
 <meta property="og:title" content="Good News Web">
 <meta property="og:description" content="Real, sourced good news, with fresh editions every three days.">
 <meta property="og:url" content="https://goodnewsweb.com/">
@@ -11,7 +11,7 @@
 <link rel="canonical" href="https://goodnewsweb.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='26' fill='%23ffb020'/%3E%3Cg stroke='%23ffb020' stroke-width='8' stroke-linecap='round'%3E%3Cpath d='M50 6v12M50 82v12M6 50h12M82 50h12M19 19l8 8M73 73l8 8M19 81l8-8M73 27l8-8'/%3E%3C/g%3E%3C/svg%3E">
 <title>Good News Web</title>
-<meta name="claude:search" content="Good News Web: a good-news website published in fresh editions every three days, covering world health, environment, science and community news with a dedicated Aotearoa New Zealand section. Readers pick an edition, can sign up for email editions,, filter by category, and swipe a rotating carousel of sourced stories that link to the original reporting. Bright sunrise-yellow design with colour-coded cards, like a positive news digest.">
+<meta name="claude:search" content="Good News Web: a good-news website published in fresh editions every three days, covering world health, environment, science and community news including Aotearoa New Zealand. Readers pick an edition, can sign up for email editions,, filter by category, and swipe a rotating carousel of sourced stories that link to the original reporting. Bright sunrise-yellow design with colour-coded cards, like a positive news digest.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
@@ -58,7 +58,7 @@ header p{margin:6px 0 0;max-width:56ch;font-size:17px}
   <div class="wrap">
     <div>
       <h1>Good News Web</h1>
-      <p>Real, sourced stories about things going right around the world, with a section just for Aotearoa New Zealand. Gathered and summarised by Claude.</p>
+      <p>Real, sourced stories about things going right around the world, including Aotearoa New Zealand. Gathered and summarised by Claude.</p>
     </div>
     <div id="stamp">A new edition every 3 days</div>
   </div>
@@ -149,21 +149,8 @@ header p{margin:6px 0 0;max-width:56ch;font-size:17px}
 footer{border-top:2px solid var(--line);margin-top:36px;padding-block:22px 40px;font-size:14px;color:var(--soft)}
 footer p{margin:0 0 6px;max-width:75ch}
 </style>
-<style>
-.nzsec{background:light-dark(#fff4cc,#241f0e);border-block:2px solid light-dark(#f3dc8a,#3a3214);margin-top:34px}
-.nzsec .wrap{padding-block:28px 30px}
-.nzhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:16px}
-.nzhead h2{font-size:clamp(26px,3.4vw,34px)}
-.nzhead span{font-size:14px;color:var(--soft)}
-</style>
-<section class="nzsec" id="nzsec" aria-labelledby="nzh">
-  <div class="wrap">
-    <div class="nzhead"><h2 id="nzh">Aotearoa New Zealand</h2><span id="nzsub"></span></div>
-    <div class="grid" id="nzgrid"></div>
-  </div>
-</section>
 <section class="wrap all">
-  <h2 id="allh">Around the world</h2>
+  <h2 id="allh">In this edition</h2>
   <div class="grid" id="grid"></div>
 </section>
 
@@ -220,25 +207,22 @@ function drawChips(){
 }
 function render(){
   const s=ed?ed.stories.slice():[];
-  s.sort((a,b)=>(a.region==="NZ")-(b.region==="NZ")||String(b.date).localeCompare(String(a.date)));
+  s.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   list=filt==="All"?s:s.filter(x=>x.cat===filt);
   const nz=s.filter(x=>x.region==="NZ").length;
-  $("edsum").textContent=ed?`${s.length} stories · ${s.length-nz} world · ${nz} Aotearoa · covers ${ed.covers||ed.label}`:"";
+  $("edsum").textContent=ed?`${s.length} stories · covers ${ed.covers||ed.label}`:"";
   $("track").innerHTML=list.length?list.map((x,i)=>`<article class="slide" style="--c:${COLORS[x.cat]||"#444"}" aria-roledescription="slide" aria-label="${i+1} of ${list.length}">
     <div class="tags"><span class="tag">${esc(x.cat)}</span><span class="tag${x.region==="NZ"?" nz":""}">${reg(x)}</span></div>
     <div><h2>${esc(x.title)}</h2><p>${esc(x.summary)}</p></div>
     <div class="meta"><a href="${esc(x.url)}" target="_blank" rel="noopener">Read at ${esc(x.source)} &#8599;</a><span>${esc(fmt(x.date))}</span></div>
   </article>`).join(""):'<p class="empty">No stories in this filter for this edition.</p>';
   const card=x=>{const i=list.indexOf(x);return `<div class="card" style="--c:${COLORS[x.cat]||"#444"}">
-    <span class="k"><i></i>${esc(x.cat)}<em>${esc(fmt(x.date))}</em></span>
+    <span class="k"><i></i>${esc(x.cat)}<span class="${x.region==="NZ"?"nz":""}">${reg(x)}</span><em>${esc(fmt(x.date))}</em></span>
     <h3>${esc(x.title)}</h3><p>${esc(x.summary)}</p>
     <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} &#8599;</a>
     <button data-i="${i}">Show in the carousel &#8593;</button></div>`};
-  const nzl=list.filter(x=>x.region==="NZ"),wl=list.filter(x=>x.region!=="NZ");
-  $("nzgrid").innerHTML=nzl.length?nzl.map(card).join(""):'<p class="empty">No Aotearoa stories in this filter for this edition.</p>';
-  $("grid").innerHTML=wl.length?wl.map(card).join(""):'<p class="empty">No world stories in this filter for this edition.</p>';
-  $("nzsub").textContent=ed?`${nzl.length} ${nzl.length===1?"story":"stories"} · ${ed.id.startsWith("highlights")?ed.label:"edition "+ed.label}`:"";
-  $("allh").textContent=`Around the world (${wl.length})`;
+  $("grid").innerHTML=list.length?list.map(card).join(""):'<p class="empty">No stories in this filter for this edition.</p>';
+  $("allh").textContent=ed?`${ed.id.startsWith("highlights")?ed.label:"Edition "+ed.label} (${list.length})`:"";
   idx=0;$("track").scrollTo({left:0,behavior:"auto"});count();restart();
 }
 function count(){$("count").textContent=list.length?`${idx+1} / ${list.length}`:""}
