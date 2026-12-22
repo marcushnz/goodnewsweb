@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="commission-factory-verification" content="4bc02c6c5b2644249f17635c8ea87d2f" />
-<meta name="description" content="Real, sourced good news from around the world and Aotearoa New Zealand, with fresh editions every three days: health, environment, science, community and sport.">
+<meta name="description" content="Real, sourced good news from around the world and Aotearoa New Zealand, with a fresh edition every day: health, environment, science, community and sport.">
 <meta property="og:title" content="Good News Web">
-<meta property="og:description" content="Real, sourced good news, with fresh editions every three days.">
+<meta property="og:description" content="Real, sourced good news, with a fresh edition every day.">
 <meta property="og:url" content="https://goodnewsweb.com/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://goodnewsweb.com/">
@@ -19,7 +19,7 @@
 <meta name="apple-mobile-web-app-title" content="Good News">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Good News Web</title>
-<meta name="claude:search" content="Good News Web: a good-news website published in fresh editions every three days, covering world health, environment, science and community news including Aotearoa New Zealand. Readers pick an edition, can sign up for email editions,, filter by category, and swipe a rotating carousel of sourced stories that link to the original reporting. Bright sunrise-yellow design with colour-coded cards, like a positive news digest.">
+<meta name="claude:search" content="Good News Web: a good-news website published in a fresh edition every day, covering world health, environment, science and community news including Aotearoa New Zealand. Readers pick an edition, can sign up for email editions,, filter by category, and swipe a rotating carousel of sourced stories that link to the original reporting. Bright sunrise-yellow design with colour-coded cards, like a positive news digest.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
@@ -68,7 +68,7 @@ header p{margin:6px 0 0;max-width:56ch;font-size:17px}
       <h1>Good News Web</h1>
       <p>Real, sourced stories about things going right around the world, including Aotearoa New Zealand. Gathered and summarised by Claude.</p>
     </div>
-    <div id="stamp">A new edition every 3 days</div>
+    <div id="stamp">A new edition every day</div>
   </div>
   <nav class="wrap eds" id="eds" aria-label="Editions"></nav>
 </header>
@@ -273,7 +273,7 @@ if(matchMedia("(prefers-reduced-motion:reduce)").matches)setPlay(false);
 
 fetch("stories.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   eds=Array.isArray(d.editions)?d.editions:[{id:"all",label:"All",covers:"",stories:d.stories||[]}];
-  $("stamp").textContent=`A new edition every 3 days${d.updated?" · Updated "+fmt(d.updated):""}`;
+  $("stamp").textContent=`A new edition every day${d.updated?" · Updated "+fmt(d.updated):""}`;
   const total=eds.reduce((n,e)=>n+(e.stories||[]).length,0);
   $("foot").textContent=`${eds.length} editions · ${total} stories so far.`;
   pickEd(eds[0]&&eds[0].id);requestAnimationFrame(tick);

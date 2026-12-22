@@ -1,7 +1,7 @@
 {
   "name": "Good News Web",
   "short_name": "Good News",
-  "description": "Real, sourced good-news stories from around the world and Aotearoa New Zealand, in a fresh edition every 3 days.",
+  "description": "Real, sourced good-news stories from around the world and Aotearoa New Zealand, in a fresh edition every day.",
   "start_url": "/?source=app",
   "scope": "/",
   "display": "standalone",
