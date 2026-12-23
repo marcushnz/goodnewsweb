@@ -120,18 +120,18 @@ header p{margin:6px 0 0;max-width:56ch;font-size:17px}
 <style>
 .promo{padding-block:30px 6px}
 .book{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;background:#1f3d2b;color:#f5ecd2;border-radius:20px;padding:clamp(18px,3vw,28px)}
-.cover{width:92px;aspect-ratio:2/3;border-radius:4px 8px 8px 4px;background:linear-gradient(90deg,#16301f 0 8%,#24563a 8%);box-shadow:4px 6px 0 rgba(0,0,0,.25);display:flex;flex-direction:column;justify-content:space-between;padding:10px 8px;color:#e8c766;font-family:"Young Serif",Georgia,serif}
-.cover b{font-size:15px;line-height:1.05}.cover small{font-size:8px;color:#f5ecd2;font-family:Figtree,sans-serif}
+.cover{display:block;width:92px;height:auto;border-radius:3px 6px 6px 3px;box-shadow:4px 6px 0 rgba(0,0,0,.25)}
 .book .lbl{font-size:13px;font-weight:700;color:#e8c766;margin:0}
 .book h3{font-size:clamp(21px,2.6vw,27px);margin:4px 0 6px;color:#fff}
 .book p{margin:0 0 12px;max-width:60ch;font-size:15px}
 .book a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:#e8c766;color:#1f3d2b;font-weight:700;text-decoration:none}
 .book .also{font-size:13px;opacity:.85;margin:10px 0 0}
+.book a.coverlink{display:block;min-height:0;padding:0;border-radius:0;background:none;width:max-content}
 @media(max-width:520px){.book{grid-template-columns:1fr}.cover{width:78px}}
 </style>
 <section class="wrap promo" aria-label="From the founder">
   <div class="book">
-    <div class="cover" aria-hidden="true"><b>The Food Fix</b><small>Dr Marcus Hawkins</small></div>
+    <a href="https://www.amazon.com/dp/B0GYDXXVQC?tag=goodnewsweb-20" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" class="coverlink"><img class="cover" src="food-fix-cover.jpg" width="240" height="386" alt="" loading="lazy"></a>
     <div>
       <p class="lbl">From the founder of Good News Web</p>
       <h3>The Food Fix: Why Carbohydrates Are Making Us Sick and How to Change That</h3>
