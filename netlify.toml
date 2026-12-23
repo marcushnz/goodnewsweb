@@ -1,3 +1,8 @@
+# Daily stories are read straight from GitHub by the page, so Netlify skips a
+# rebuild when a commit changes only stories.json and/or archive.json.
+[build]
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)stories.json' ':(exclude)archive.json'"
+
 [[headers]]
   for = "/stories.json"
   [headers.values]

@@ -80,7 +80,8 @@ function draw(){
   }
   $("list").innerHTML=html||"<p>No stories match.</p>";
 }
-fetch("archive.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+const getData=n=>fetch("https://raw.githubusercontent.com/marcushnz/goodnewsweb/main/"+n+"?t="+Math.floor(Date.now()/300000),{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch(n,{cache:"no-cache"}).then(r=>r.json()));
+getData("archive.json").then(d=>{
   all=(d.stories||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   [...new Set(all.map(s=>s.cat))].sort().forEach(c=>$("cat").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
   draw();

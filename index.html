@@ -274,7 +274,8 @@ document.addEventListener("visibilitychange",()=>{hold=document.hidden});
 addEventListener("claude:export",e=>e.detail.setRows(".all",list.map(x=>({Edition:ed?ed.label:"",Region:reg(x),Category:x.cat,Headline:x.title,Summary:x.summary,Date:x.date,Source:x.source,Link:x.url}))));
 if(matchMedia("(prefers-reduced-motion:reduce)").matches)setPlay(false);
 
-fetch("stories.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+const getData=n=>fetch("https://raw.githubusercontent.com/marcushnz/goodnewsweb/main/"+n+"?t="+Math.floor(Date.now()/300000),{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch(n,{cache:"no-cache"}).then(r=>r.json()));
+getData("stories.json").then(d=>{
   eds=Array.isArray(d.editions)?d.editions:[{id:"all",label:"All",covers:"",stories:d.stories||[]}];
   $("stamp").textContent=`A new edition every day${d.updated?" · Updated "+fmt(d.updated):""}`;
   const total=eds.reduce((n,e)=>n+(e.stories||[]).length,0);
