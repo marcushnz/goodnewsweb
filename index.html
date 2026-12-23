@@ -76,6 +76,7 @@ header p{margin:6px 0 0;max-width:56ch;font-size:17px}
 <style>
 .chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
+.archchip{text-decoration:none;color:inherit;border-style:dashed}
 .chip{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px}
 .chip i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--ink))}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -214,7 +215,7 @@ function drawChips(){
   if(!opts.includes(filt))filt="All";
   const lab={All:"All",NZ:"Aotearoa NZ",World:"World"};
   const rc=opts.length-cats.length;
-  $("chips").innerHTML=opts.map((c,i)=>(i===rc&&i>0?'<span class="sep" aria-hidden="true"></span>':"")+`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===filt}" style="--c:${COLORS[c]||(c==="NZ"?"#e0a800":"currentColor")}">${c==="All"||c==="World"?"":"<i></i>"}${esc(lab[c]||c)}</button>`).join("");
+  $("chips").innerHTML=opts.map((c,i)=>(i===rc&&i>0?'<span class="sep" aria-hidden="true"></span>':"")+`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===filt}" style="--c:${COLORS[c]||(c==="NZ"?"#e0a800":"currentColor")}">${c==="All"||c==="World"?"":"<i></i>"}${esc(lab[c]||c)}</button>`).join("")+'<span class="sep" aria-hidden="true"></span><a class="chip archchip" href="archive.html">Story archive &rarr;</a>';
 }
 function render(){
   const s=ed?ed.stories.slice():[];
@@ -256,7 +257,7 @@ function setPlay(v){playing=v;$("play").innerHTML=v?"&#10074;&#10074;":"&#9654;"
 function pickEd(id){ed=eds.find(e=>e.id===id)||eds[0]||null;drawEds();drawChips();render()}
 
 $("eds").addEventListener("click",e=>{const b=e.target.closest(".ed");if(b)pickEd(b.dataset.id)});
-$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filt=b.dataset.c;try{localStorage.setItem("gn-filter",filt)}catch(x){}drawChips();render()});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button.chip");if(!b)return;filt=b.dataset.c;try{localStorage.setItem("gn-filter",filt)}catch(x){}drawChips();render()});
 $("prev").addEventListener("click",()=>go(idx-1));
 $("next").addEventListener("click",()=>go(idx+1));
 $("play").addEventListener("click",()=>setPlay(!playing));
