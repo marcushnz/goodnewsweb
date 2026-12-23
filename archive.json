@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "stories": [
+  {
+   "id": "ulefnersen-fus-als-breakthrough",
+   "cat": "Health",
+   "region": "World",
+   "title": "Experimental drug for a rare inherited form of ALS gets fast-tracked",
+   "summary": "The US FDA gave Breakthrough Therapy status to ulefnersen after a phase 3 trial showed better function and survival than placebo in people with FUS-ALS. It is not yet approved.",
+   "date": "2026-12-23",
+   "source": "NR Times",
+   "url": "https://nrtimes.co.uk/als-drug-receives-fda-breakthrough-designation/",
+   "edition": "2026-12-24"
+  },
+  {
+   "id": "wcs-khulan-mongolia-return",
+   "cat": "Environment",
+   "region": "World",
+   "title": "Wild asses cross back into old Mongolian range as fences come down",
+   "summary": "Hundreds of khulan have been recorded east of the Trans-Mongolian Railway after work to reconnect habitat split by fencing, one of 12 standout wins in the Wildlife Conservation Society's 2026 review.",
+   "date": "2026-12-22",
+   "source": "News of Bahrain",
+   "url": "https://www.newsofbahrain.com/en/article/2026s-remarkable-wildlife-conservation-wins",
+   "edition": "2026-12-24"
+  },
+  {
+   "id": "karnataka-elephant-sanctuaries",
+   "cat": "Environment",
+   "region": "World",
+   "title": "Indian state plans three elephant sanctuaries to ease conflict with people",
+   "summary": "Karnataka, home to more wild elephants than any other Indian state, will create three large sanctuaries with soft-release centres and treat human-wildlife conflict like a natural disaster.",
+   "date": "2026-12-22",
+   "source": "Nature World News",
+   "url": "https://www.natureworldnews.com/articles/74670/20261223/karnataka-elephant-sanctuaries-planned-state-moves-treat-wildlife-conflict-disaster.htm",
+   "edition": "2026-12-24"
+  },
   {
    "id": "swannanoa-solar",
    "cat": "Environment",
@@ -11,6 +44,28 @@
    "source": "RNZ",
    "url": "https://www.rnz.co.nz/news/business/3296175/meridian-gets-consent-for-south-island-solar-farm",
    "edition": "2026-12-21"
+  },
+  {
+   "id": "meridian-canterbury-solar-farm",
+   "cat": "Environment",
+   "region": "NZ",
+   "title": "Consent granted for a big solar farm near Christchurch",
+   "summary": "Meridian Energy has been given the go-ahead for a South Island solar farm expected to supply enough electricity for around 50,000 homes.",
+   "date": "2026-12-21",
+   "source": "RNZ",
+   "url": "https://www.rnz.co.nz/news/national/3296175/meridian-gets-consent-for-south-island-solar-farm",
+   "edition": "2026-12-24"
+  },
+  {
+   "id": "black-caps-adelaide-test-win",
+   "cat": "Sport",
+   "region": "NZ",
+   "title": "Black Caps beat Australia in a Test for the first time since 2011",
+   "summary": "New Zealand won a tense Adelaide Test by 77 runs, with second-Test bowler Matt Fisher taking four wickets, including two in two balls in the final hour, to end a 15-year wait for a Test win over Australia.",
+   "date": "2026-12-21",
+   "source": "Dawn (AFP)",
+   "url": "https://dawn.com/news/2052802/new-zealand-claim-adelaide-cliffhanger-for-first-test-win-over-australia-in-15-years",
+   "edition": "2026-12-24"
   },
   {
    "id": "rock-iguanas",
