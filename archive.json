@@ -2,36 +2,47 @@
  "updated": "2026-12-24",
  "stories": [
   {
-   "id": "ulefnersen-fus-als-breakthrough",
+   "id": "fiordland-ai-traps",
+   "cat": "Environment",
+   "region": "NZ",
+   "title": "AI predator alerts for Fiordland's island sanctuaries",
+   "summary": "A $250,000 gift from the Leslie Hutchins Conservation Foundation will fund AI-powered monitoring that spots predators and sends near real-time alerts by satellite. It starts on Pukenui/Anchor Island, with lessons shared to Breaksea and Chalky islands.",
+   "date": "2026-12-23",
+   "source": "Department of Conservation",
+   "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/innovation-investment-for-fiordland-islands/",
+   "edition": "2026-12-24"
+  },
+  {
+   "id": "new-species-2026",
+   "cat": "Science & Space",
+   "region": "World",
+   "title": "A new wild cat leads the year's standout new species",
+   "summary": "Science News picked six of 2026's most remarkable newly described species, led by the Andean tiger cat Leopardus tilcayo, the first new living cat species in over a century. A tiny deep-sea octopus from the Galápagos also made the list.",
+   "date": "2026-12-23",
+   "source": "Science News",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026",
+   "edition": "2026-12-24"
+  },
+  {
+   "id": "india-rooftop-solar",
+   "cat": "Environment",
+   "region": "World",
+   "title": "10 million Indian households sign up for rooftop solar",
+   "summary": "India's PM Surya Ghar scheme has passed 10 million registrations, with about 100,000 home systems being added every five days. The aim is solar on 10 million rooftops by March 2027.",
+   "date": "2026-12-23",
+   "source": "Down To Earth",
+   "url": "https://www.downtoearth.org.in/energy/pm-surya-ghar-scheme-hits-10-million-registrations",
+   "edition": "2026-12-24"
+  },
+  {
+   "id": "mrna-melanoma-review",
    "cat": "Health",
    "region": "World",
-   "title": "Experimental drug for a rare inherited form of ALS gets fast-tracked",
-   "summary": "The US FDA gave Breakthrough Therapy status to ulefnersen after a phase 3 trial showed better function and survival than placebo in people with FUS-ALS. It is not yet approved.",
-   "date": "2026-12-23",
-   "source": "NR Times",
-   "url": "https://nrtimes.co.uk/als-drug-receives-fda-breakthrough-designation/",
-   "edition": "2026-12-24"
-  },
-  {
-   "id": "wcs-khulan-mongolia-return",
-   "cat": "Environment",
-   "region": "World",
-   "title": "Wild asses cross back into old Mongolian range as fences come down",
-   "summary": "Hundreds of khulan have been recorded east of the Trans-Mongolian Railway after work to reconnect habitat split by fencing, one of 12 standout wins in the Wildlife Conservation Society's 2026 review.",
+   "title": "Personalised mRNA cancer vaccine put on the fast track",
+   "summary": "The US FDA has granted priority review to Merck and Moderna's tailor-made melanoma vaccine, with a decision due by June 2027. In a 1,137-patient trial, adding it to immunotherapy cut the risk of the cancer returning or death by 42%.",
    "date": "2026-12-22",
-   "source": "News of Bahrain",
-   "url": "https://www.newsofbahrain.com/en/article/2026s-remarkable-wildlife-conservation-wins",
-   "edition": "2026-12-24"
-  },
-  {
-   "id": "karnataka-elephant-sanctuaries",
-   "cat": "Environment",
-   "region": "World",
-   "title": "Indian state plans three elephant sanctuaries to ease conflict with people",
-   "summary": "Karnataka, home to more wild elephants than any other Indian state, will create three large sanctuaries with soft-release centres and treat human-wildlife conflict like a natural disaster.",
-   "date": "2026-12-22",
-   "source": "Nature World News",
-   "url": "https://www.natureworldnews.com/articles/74670/20261223/karnataka-elephant-sanctuaries-planned-state-moves-treat-wildlife-conflict-disaster.htm",
+   "source": "Reuters",
+   "url": "https://finance.yahoo.com/healthcare/articles/us-fda-grants-priority-review-114701468.html",
    "edition": "2026-12-24"
   },
   {
@@ -46,25 +57,14 @@
    "edition": "2026-12-21"
   },
   {
-   "id": "meridian-canterbury-solar-farm",
-   "cat": "Environment",
-   "region": "NZ",
-   "title": "Consent granted for a big solar farm near Christchurch",
-   "summary": "Meridian Energy has been given the go-ahead for a South Island solar farm expected to supply enough electricity for around 50,000 homes.",
-   "date": "2026-12-21",
-   "source": "RNZ",
-   "url": "https://www.rnz.co.nz/news/national/3296175/meridian-gets-consent-for-south-island-solar-farm",
-   "edition": "2026-12-24"
-  },
-  {
-   "id": "black-caps-adelaide-test-win",
+   "id": "black-caps-adelaide",
    "cat": "Sport",
    "region": "NZ",
    "title": "Black Caps beat Australia in a Test for the first time since 2011",
-   "summary": "New Zealand won a tense Adelaide Test by 77 runs, with second-Test bowler Matt Fisher taking four wickets, including two in two balls in the final hour, to end a 15-year wait for a Test win over Australia.",
+   "summary": "A depleted New Zealand attack bowled Australia out late on a 40°C final day in Adelaide to win by 77 runs. It's their first ever Test win at Adelaide Oval and puts them 1-0 up in the series.",
    "date": "2026-12-21",
-   "source": "Dawn (AFP)",
-   "url": "https://dawn.com/news/2052802/new-zealand-claim-adelaide-cliffhanger-for-first-test-win-over-australia-in-15-years",
+   "source": "Otago Daily Times / RNZ",
+   "url": "https://www.odt.co.nz/sport/cricket/black-caps-beat-australia-in-thriller-for-historic-win-in-adelaide-jsqt853r",
    "edition": "2026-12-24"
   },
   {
