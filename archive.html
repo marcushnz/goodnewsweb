@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story archive · Good News Web</title>
+<meta name="description" content="Every good-news story published on Good News Web, searchable by word, category and region.">
+<link rel="canonical" href="https://goodnewsweb.com/archive.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='26' fill='%23ffb020'/%3E%3Cg stroke='%23ffb020' stroke-width='8' stroke-linecap='round'%3E%3Cpath d='M50 6v12M50 82v12M6 50h12M82 50h12M19 19l8 8M73 73l8 8M19 81l8-8M73 27l8-8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#ffcf3f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#15130d);--ink:light-dark(#1d1a14,#f6f1e4);--soft:light-dark(#5b5446,#bdb4a0);--sun:light-dark(#ffcf3f,#3a2f0a);--sunInk:light-dark(#1d1a14,#ffe28a);--card:light-dark(#ffffff,#211e16);--line:light-dark(#ece4cf,#363022);--coral:#ff5a3c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+header{background:var(--sun);color:var(--sunInk);padding-block:22px 26px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+h1{font-size:clamp(28px,5vw,42px);text-transform:uppercase;letter-spacing:.02em;margin-top:4px}
+header p{margin:8px 0 0;max-width:60ch}
+.tools{display:flex;flex-wrap:wrap;gap:10px;padding-block:20px 8px}
+.tools input,.tools select{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:12px;min-height:44px;padding:6px 12px}
+.tools input{flex:1 1 220px}
+#count{color:var(--soft);font-size:14px;margin:6px 0 0}
+h2{font-size:22px;margin:28px 0 10px;padding-top:6px;border-top:2px solid var(--line)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--soft)}
+.cat{font-weight:700;color:var(--c)}
+.cat::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px}
+.reg{border:1px solid var(--line);border-radius:999px;padding:0 8px}
+.item h3{font-size:19px;margin:6px 0 4px}
+.item p{margin:0 0 6px}
+.item a{font-weight:600}
+footer{color:var(--soft);font-size:14px;padding-block:30px 40px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="back" href="/">&larr; Back to Good News Web</a>
+  <h1>Story archive</h1>
+  <p>Every story that has appeared on Good News Web, newest first. Each one links to the original reporting.</p>
+</div></header>
+<main class="wrap">
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search stories" aria-label="Search stories">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="reg" aria-label="Region"><option value="">World and Aotearoa</option><option value="World">World</option><option value="NZ">Aotearoa</option></select>
+  </div>
+  <p id="count" aria-live="polite">Loading…</p>
+  <div id="list"></div>
+</main>
+<footer class="wrap">
+  <p>Summaries are written with AI assistance from the original sources, so check the source before quoting figures.</p>
+  <p>As an Amazon Associate I earn from qualifying purchases.</p>
+</footer>
+<script>
+{
+const COLORS={"Health":"#d6336c","Environment":"#2b8a3e","Science & Space":"#3b5bdb","Community":"#e8590c","Sport":"#7048e8"};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=d=>{const [y,m,dd]=String(d).split("-").map(Number);return y&&m&&dd?new Date(y,m-1,dd).toLocaleDateString("en-NZ",{day:"numeric",month:"short",year:"numeric"}):String(d)};
+const month=d=>{const [y,m]=String(d).split("-").map(Number);return y&&m?new Date(y,m-1,1).toLocaleDateString("en-NZ",{month:"long",year:"numeric"}):"Other"};
+const safe=u=>/^https?:\/\//i.test(u)?u:"#";
+let all=[];
+function draw(){
+  const q=$("q").value.trim().toLowerCase(),c=$("cat").value,r=$("reg").value;
+  const rows=all.filter(s=>(!c||s.cat===c)&&(!r||s.region===r)&&(!q||(s.title+" "+s.summary+" "+s.source).toLowerCase().includes(q)));
+  $("count").textContent=`${rows.length} of ${all.length} stories`;
+  let html="",cur="";
+  for(const s of rows){
+    const m=month(s.date); if(m!==cur){cur=m;html+=`<h2>${esc(m)}</h2>`}
+    html+=`<article class="item" style="--c:${COLORS[s.cat]||"#888"}"><div class="meta"><span class="cat">${esc(s.cat)}</span><span class="reg">${s.region==="NZ"?"Aotearoa":"World"}</span><span>${esc(fmt(s.date))}</span></div><h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p><a href="${esc(safe(s.url))}" target="_blank" rel="noopener">Read at ${esc(s.source)} &#8599;</a></article>`;
+  }
+  $("list").innerHTML=html||"<p>No stories match.</p>";
+}
+fetch("archive.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+  all=(d.stories||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  [...new Set(all.map(s=>s.cat))].sort().forEach(c=>$("cat").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
+  draw();
+}).catch(()=>{$("count").textContent="The archive could not be loaded. Please try again later."});
+["q","cat","reg"].forEach(id=>$(id).addEventListener("input",draw));
+}
+</script>
+<script data-goatcounter="https://goodnewsweb.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

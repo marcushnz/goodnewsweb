@@ -156,10 +156,12 @@ header p{margin:6px 0 0;max-width:56ch;font-size:17px}
 .card button{all:unset;cursor:pointer;font-size:14px;font-weight:600;color:var(--soft);display:inline-flex;align-items:center;min-height:44px;padding:0 4px;margin:-11px -4px}
 footer{border-top:2px solid var(--line);margin-top:36px;padding-block:22px 40px;font-size:14px;color:var(--soft)}
 footer p{margin:0 0 6px;max-width:75ch}
+.archlink{margin:22px 0 0}.archlink a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 </style>
 <section class="wrap all">
   <h2 id="allh">In this edition</h2>
   <div class="grid" id="grid"></div>
+  <p class="archlink"><a href="archive.html">Looking for an older story? Browse the full story archive &rarr;</a></p>
 </section>
 
 
@@ -275,7 +277,7 @@ fetch("stories.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   eds=Array.isArray(d.editions)?d.editions:[{id:"all",label:"All",covers:"",stories:d.stories||[]}];
   $("stamp").textContent=`A new edition every day${d.updated?" · Updated "+fmt(d.updated):""}`;
   const total=eds.reduce((n,e)=>n+(e.stories||[]).length,0);
-  $("foot").textContent=`${eds.length} editions · ${total} stories so far.`;
+  $("foot").innerHTML=`${eds.length} editions · ${total} stories on the site now · <a href="archive.html">See every story in the archive</a>`;
   pickEd(eds[0]&&eds[0].id);requestAnimationFrame(tick);
 }).catch(()=>{$("track").innerHTML='<article class="slide" style="--c:#555"><div class="tags"><span class="tag">Oops</span></div><div><h2>Stories didn\'t load</h2><p>Try refreshing the page.</p></div><div></div></article>'});
 }
