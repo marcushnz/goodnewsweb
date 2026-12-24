@@ -77,6 +77,7 @@ header p{margin:6px 0 0;max-width:56ch;font-size:17px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip.archchip{text-decoration:none;color:#fff;background:#d9480f;border-color:#d9480f}.chip.archchip:hover{background:#c2410c;border-color:#c2410c}
+.chip.suggestchip{text-decoration:none;color:#fff;background:#2b8a3e;border-color:#2b8a3e}.chip.suggestchip:hover{background:#237032;border-color:#237032}
 .chip{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px}
 .chip i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--ink))}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -215,7 +216,7 @@ function drawChips(){
   if(!opts.includes(filt))filt="All";
   const lab={All:"All",NZ:"Aotearoa NZ",World:"World"};
   const rc=opts.length-cats.length;
-  $("chips").innerHTML=opts.map((c,i)=>(i===rc&&i>0?'<span class="sep" aria-hidden="true"></span>':"")+`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===filt}" style="--c:${COLORS[c]||(c==="NZ"?"#e0a800":"currentColor")}">${c==="All"||c==="World"?"":"<i></i>"}${esc(lab[c]||c)}</button>`).join("")+'<span class="sep" aria-hidden="true"></span><a class="chip archchip" href="archive.html">Story archive &rarr;</a>';
+  $("chips").innerHTML=opts.map((c,i)=>(i===rc&&i>0?'<span class="sep" aria-hidden="true"></span>':"")+`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===filt}" style="--c:${COLORS[c]||(c==="NZ"?"#e0a800":"currentColor")}">${c==="All"||c==="World"?"":"<i></i>"}${esc(lab[c]||c)}</button>`).join("")+'<span class="sep" aria-hidden="true"></span><a class="chip archchip" href="archive.html">Story archive &rarr;</a><a class="chip suggestchip" href="https://docs.google.com/forms/d/e/1FAIpQLSfksDREi3f5uifijcaCQpn4-WPeJcsi0FU2OzVK10BzgsgoxA/viewform" target="_blank" rel="noopener">Suggest a story</a>';
 }
 function render(){
   const s=ed?ed.stories.slice():[];
