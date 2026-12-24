@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "stories": [
+  {
+   "id": "white-ferns-sweep",
+   "cat": "Sport",
+   "region": "NZ",
+   "title": "White Ferns finish unbeaten in both series against Bangladesh",
+   "summary": "A five-wicket win in Mt Maunganui wrapped up the one-day series for Melie Kerr's side. They had already won all three T20 internationals.",
+   "date": "2026-12-24",
+   "source": "1News",
+   "url": "https://www.1news.co.nz/2026/12/24/white-ferns-captain-melie-kerr-impressed-after-bangladesh-series-win/",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "loxsat-mahia",
+   "cat": "Science & Space",
+   "region": "NZ",
+   "title": "Mahia launch puts a space refuelling test into orbit",
+   "summary": "A Rocket Lab Electron lifted off from the Mahia Peninsula carrying LOXSAT, a NASA-backed mission built by Eta Space. Over a planned nine months it will practise storing and moving liquid oxygen in orbit, a step towards refuelling craft bound for the Moon and Mars.",
+   "date": "2026-12-23",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "chimp-pacemaker",
+   "cat": "Health",
+   "region": "World",
+   "title": "Roger the chimpanzee is thriving after a world-first pacemaker",
+   "summary": "Vets threaded a tiny wireless pacemaker into the heart of a 35-year-old chimp at a Florida sanctuary after he developed complete heart block. Months on from the August operation he has fully recovered and is back leading his group.",
+   "date": "2026-12-23",
+   "source": "CBS News Detroit / AP",
+   "url": "https://www.cbsnews.com/detroit/news/florida-chimpanzee-receives-lifesaving-pacemaker/",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "mistletoe-genome",
+   "cat": "Science & Space",
+   "region": "World",
+   "title": "Mistletoe earns a world record for its enormous genome",
+   "summary": "Scientists in the UK have pieced together European mistletoe's DNA, about 94 billion letters long and more than 30 times the size of ours. It's the largest genome ever assembled at chromosome scale, and it's free for any researcher to use.",
+   "date": "2026-12-23",
+   "source": "Wellcome Sanger Institute",
+   "url": "https://www.sanger.ac.uk/news_item/mistletoe-genome-claims-guinness-world-records-title/",
+   "edition": "2026-12-25"
+  },
   {
    "id": "fiordland-ai-traps",
    "cat": "Environment",
@@ -33,6 +77,39 @@
    "source": "Down To Earth",
    "url": "https://www.downtoearth.org.in/energy/pm-surya-ghar-scheme-hits-10-million-registrations",
    "edition": "2026-12-24"
+  },
+  {
+   "id": "kea-sunshine",
+   "cat": "Science & Space",
+   "region": "NZ",
+   "title": "Kea 'laugh' four times as often when the sun is out",
+   "summary": "University of Canterbury researchers found wild kea make their laughter-like warble about four times more in sunshine than under cloud, even when they aren't playing. It's a hint that good weather may lift a parrot's mood too.",
+   "date": "2026-12-22",
+   "source": "University of Canterbury",
+   "url": "https://www.canterbury.ac.nz/news-and-events/news/2026/laughing-mountain-parrots-find-their-place-in-the-sun-",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "mieza-mosaic",
+   "cat": "Science & Space",
+   "region": "World",
+   "title": "Vast mosaic found where Aristotle is thought to have taught Alexander",
+   "summary": "Archaeologists in northern Greece have uncovered a pebble mosaic of about 150 square metres, filled with twining flowers and nymphs who are half woman, half blossom. Only half has been revealed so far, with the rest to come next season.",
+   "date": "2026-12-22",
+   "source": "PBS News / AP",
+   "url": "https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "melbourne-grasslands",
+   "cat": "Environment",
+   "region": "World",
+   "title": "Rare wildlife is returning to Melbourne's western grasslands",
+   "summary": "Fat-tailed dunnarts have been recorded for the first time in 15 years, and rare spiny rice-flowers have come up en masse. Around 50,000 native plants have gone in over two springs as the reserve is restored.",
+   "date": "2026-12-22",
+   "source": "Time Out Melbourne",
+   "url": "https://timeout.com/melbourne/news/melbournes-western-grasslands-are-seeing-the-return-of-rare-and-threatened-plant-and-animal-species-122226",
+   "edition": "2026-12-25"
   },
   {
    "id": "mrna-melanoma-review",
