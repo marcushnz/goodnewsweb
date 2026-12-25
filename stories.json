@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "editions": [
+    {
+      "id": "2026-12-26",
+      "label": "26 Dec",
+      "covers": "23–25 Dec",
+      "stories": [
+        {"id":"whanganui-awa-educator","cat":"Environment","region":"NZ","title":"Young Whanganui educator honoured for her work on local waterways","summary":"Timara Wallace, 24, has won a Taranaki Regional Council environmental award for improving water quality. Her work has included river monitoring, wānanga and time with kura across Ngā Rauru Kītahi.","date":"2026-12-25","source":"Te Ao Māori News","url":"https://www.teaonews.co.nz/2026/12/25/the-whanganui-wahine-inspiring-rangatahi-to-care-for-their-awa/"},
+        {"id":"otara-block-lights","cat":"Community","region":"NZ","title":"Ōtara neighbours turn their streets into a free Christmas light show","summary":"What began with neighbours around Cooper Crescent now covers several streets, with home-made displays and front-yard food stalls. This year it drew visitors from as far away as Pukekohe.","date":"2026-12-25","source":"1News","url":"https://www.1news.co.nz/2026/12/25/otara-flavour-christmas-lights-up-in-south-auckland/"},
+        {"id":"kaihu-river-rangatahi","cat":"Environment","region":"NZ","title":"Northland rangatahi help bring the Kaihu River back to health","summary":"A youth-focused project backed by a $20,000 Foundation North grant involves more than 3,600 native plants and seven wānanga. Young people are learning to read the river's health and spot the places that need restoring.","date":"2026-12-23","source":"Te Ao Māori News","url":"https://www.teaonews.co.nz/2026/12/23/northland-rangatahi-receive-20000-grant-to-help-restore-the-kaihu-river/"},
+        {"id":"seoul-otters","cat":"Environment","region":"World","title":"Otters are thriving again in the heart of Seoul","summary":"Eurasian otters vanished from the city's stretch of the Han River in the 1980s, and just one was recorded in 2016. After years of swapping concrete banks for natural ones, this year's count found 27.","date":"2026-12-24","source":"Good News Network","url":"https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"},
+        {"id":"nicu-twins-home","cat":"Health","region":"World","title":"Twins born at 23 weeks share their first Christmas at home","summary":"The Texas brothers each weighed about 700 grams at birth, and one spent 509 days in intensive care before going home in May. They turn two on 27 December.","date":"2026-12-24","source":"Good News Network","url":"https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"},
+        {"id":"ancient-trees-app","cat":"Community","region":"World","title":"An app for finding remarkable old trees near you","summary":"A designer had the idea while walking through Lisbon, and people in dozens of countries have since added thousands of trees. The map points you to ancient or quirky ones worth going out of your way for.","date":"2026-12-24","source":"Good News Network","url":"https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/"},
+        {"id":"curiosity-record","cat":"Science & Space","region":"World","title":"Curiosity becomes the longest-working rover on Mars","summary":"NASA's rover reached its 5,112th Martian day on 23 December, one more than Opportunity managed. It landed in 2012 and is still exploring Gale Crater.","date":"2026-12-23","source":"NASA","url":"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"}
+      ]
+    },
     {
       "id": "2026-12-25",
       "label": "25 Dec",
