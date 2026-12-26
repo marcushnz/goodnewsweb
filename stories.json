@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "editions": [
+    {
+      "id": "2026-12-27",
+      "label": "27 Dec",
+      "covers": "24–26 Dec",
+      "stories": [
+        {"id":"manava-midnight","cat":"Community","region":"NZ","title":"Free Pacific celebration to welcome 2027 in central Auckland","summary":"Mānava Midnight will fill Aotea Square on New Year's Eve with a line-up curated by musician Ladi6, champion fireknife dancers and more than 20 market stalls. Trains will also run on New Year's Eve for the first time since 2019.","date":"2026-12-25","source":"1News","url":"https://www.1news.co.nz/2026/12/25/aucklands-300k-pacific-celebration-to-welcome-2027/"},
+        {"id":"wanaka-haircuts","cat":"Community","region":"NZ","title":"Wānaka man swaps haircuts for Christmas donations","summary":"Jake Jolly cut hair in return for charitable donations and took on odd jobs around town. The effort paid for an $850 supermarket card, which he has now handed over.","date":"2026-12-26","source":"Otago Daily Times","url":"https://odt.co.nz/otago/wanaka/jolly-man-spreads-christmas-cheer-pei1xw4j"},
+        {"id":"meals-on-wheels-75","cat":"Community","region":"NZ","title":"Meals on Wheels marks 75 years with Christmas deliveries","summary":"Red Cross volunteers in Christchurch were set to take hot meals to people's doors on Christmas Day, one of them for the sixth year. The City Mission also prepared 1,800 food parcels, enough for about 7,000 people.","date":"2026-12-25","source":"Chris Lynch Media","url":"https://www.chrislynchmedia.com/news-items/christchurch-celebrates-christmas-day-with-community-spirit-and-generosity/"},
+        {"id":"eu-renewables-half","cat":"Environment","region":"World","title":"Renewables made just over half of the EU's electricity last quarter","summary":"Clean sources supplied 50.7% of EU power from July to September, up from 49.6% a year earlier. Solar did most of the lifting, with output about 22% higher than the previous summer.","date":"2026-12-26","source":"IntelliNews via Yahoo News","url":"https://www.yahoo.com/news/science/articles/solar-lifts-renewables-above-half-135123775.html"},
+        {"id":"canary-loggerheads","cat":"Environment","region":"World","title":"Turtles raised in care for 16 years are thriving at sea","summary":"Three loggerheads released in early December from the Fuerteventura beach where they hatched in 2010 are already ranging widely, one of them more than 400 km in two weeks. Satellite trackers let the public follow along.","date":"2026-12-25","source":"The Olive Press","url":"https://www.theolivepress.es/spain-news/2026/12/25/fuerteventura-turtles/"},
+        {"id":"sock-kid","cat":"Community","region":"World","title":"Kentucky teen wraps up a decade of collecting warm clothes","summary":"At seven, he noticed a homeless man with a hole in his sock and spent $40 of his paper-round savings on new pairs to give away. Ten years on, his yearly drive has gathered more than 20,000 winter items.","date":"2026-12-25","source":"Good News Network","url":"https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"},
+        {"id":"pygmy-hippo-calf","cat":"Environment","region":"World","title":"Endangered pygmy hippo born just before Christmas","summary":"A healthy 13-pound (about 6 kg) male calf arrived at Virginia's Metro Richmond Zoo on 21 December. Fewer than 2,500 adult pygmy hippos are thought to remain in the wild.","date":"2026-12-24","source":"WGME","url":"https://wgme.com/news/nation-world/rare-hippo-born-days-before-christmas-at-virginia-zoo"}
+      ]
+    },
     {
       "id": "2026-12-26",
       "label": "26 Dec",
