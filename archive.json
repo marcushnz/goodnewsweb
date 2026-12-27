@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "stories": [
+    {
+      "id": "hobson-bay-boardwalk",
+      "cat": "Community",
+      "region": "NZ",
+      "title": "Auckland's 7km path from Glen Innes towards the waterfront is finished",
+      "summary": "An 870-metre boardwalk beside Hobson Bay has filled the last gap in Te Ara ki Uta ki Tai, a shared walking and cycling path begun in 2015. The new section has a lookout and artworks, and the route links three train stations.",
+      "date": "2026-12-27",
+      "source": "1News",
+      "url": "https://www.1news.co.nz/2026/12/27/final-stretch-of-7km-auckland-walking-and-cycling-path-opens/",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "whangarei-search-safe",
+      "cat": "Community",
+      "region": "NZ",
+      "title": "Missing Northland woman found safe after Christmas search",
+      "summary": "A 79-year-old missing since Christmas Eve was found safe on Boxing Day evening. Land Search and Rescue volunteers, a helicopter crew and locals had searched through the holiday, and her family thanked the community for finding her.",
+      "date": "2026-12-27",
+      "source": "NZ Police via LiveNews",
+      "url": "https://livenews.co.nz/2026/12/27/missing-person-jenny-antunovic-located/",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "essex-shorebirds",
+      "cat": "Environment",
+      "region": "World",
+      "title": "Beach-nesting birds bounce back on the Essex coast",
+      "summary": "Fifteen of 32 ringed plover nests succeeded this year, producing 35 chicks, compared with just one successful nest in 2023. Essex Wildlife Trust also recorded its first fledged little tern in eight years and the return of a wasp unseen there for 17.",
+      "date": "2026-12-27",
+      "source": "Yahoo News UK / Echo",
+      "url": "https://uk.news.yahoo.com/rare-discoveries-nature-reopening-essex-040000006.html",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "bennu-phosphorus",
+      "cat": "Science & Space",
+      "region": "World",
+      "title": "Asteroid sample holds another of life's key ingredients",
+      "summary": "Two research teams have found phosphorus-bearing molecules in material NASA brought back from asteroid Bennu, including the type of chemical bond that holds DNA together. It adds to the amino acids, sugars and DNA bases already found in the sample.",
+      "date": "2026-12-26",
+      "source": "SciTechDaily / University of Arizona",
+      "url": "https://scitechdaily.com/asteroid-bennu-sample-reveals-a-missing-chemical-ingredient-for-life/",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "wisconsin-free-tuition",
+      "cat": "Community",
+      "region": "World",
+      "title": "Free university tuition for more Wisconsin families",
+      "summary": "The University of Wisconsin–Madison will cover tuition and fees for new in-state students whose families earn US$100,000 or less. The scheme, paid for from the university's own resources, has already helped 8,462 students since 2018.",
+      "date": "2026-12-26",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+      "edition": "2026-12-28"
+    },
     {
       "id": "wanaka-haircuts",
       "cat": "Community",
@@ -22,6 +77,17 @@
       "source": "IntelliNews via Yahoo News",
       "url": "https://www.yahoo.com/news/science/articles/solar-lifts-renewables-above-half-135123775.html",
       "edition": "2026-12-27"
+    },
+    {
+      "id": "pelican-lake-ladder",
+      "cat": "Community",
+      "region": "World",
+      "title": "Couple's ladder rescues two people from a car in an icy lake",
+      "summary": "Driving home by back roads in a Minnesota snowstorm, Gabby and Andrew Ryski came across a car that had broken through lake ice. Andrew stretched the ladder from his truck out to it, and both people on board crossed to shore unhurt.",
+      "date": "2026-12-25",
+      "source": "CNN via CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/25/good-samaritans-rescue-people-from-car-in-frozen-lake/",
+      "edition": "2026-12-28"
     },
     {
       "id": "manava-midnight",
