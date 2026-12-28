@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stories": [
+    {
+      "id": "kaiteriteri-orcas",
+      "cat": "Environment",
+      "region": "NZ",
+      "title": "Orcas delight swimmers at Kaiteriteri",
+      "summary": "Two orcas cruised close to the sand at Breaker Bay on Monday afternoon while their mother stayed further out. If you are lucky enough to see orcas, the advice is to keep at least 50 metres away.",
+      "date": "2026-12-28",
+      "source": "1News",
+      "url": "https://www.1news.co.nz/2026/12/28/beachgoers-delight-as-orcas-grace-beach-in-kaiteriteri/",
+      "edition": "2026-12-29"
+    },
+    {
+      "id": "big-catch-up-vaccines",
+      "cat": "Health",
+      "region": "World",
+      "title": "Catch-up vaccine drive reaches more than 21 million children",
+      "summary": "A campaign in 36 countries gave over 150 million doses to children who missed out during the pandemic. It features in a World Health Organization look back at 2026, along with eight countries certified free of trachoma, an eye disease that can cause blindness.",
+      "date": "2026-12-28",
+      "source": "UN News via The Manila Times",
+      "url": "https://www.manilatimes.net/2026/12/28/world/un-news/12-reasons-to-be-optimistic-about-global-health-in-2026/2498048",
+      "edition": "2026-12-29"
+    },
+    {
+      "id": "us-volunteering-record",
+      "cat": "Community",
+      "region": "World",
+      "title": "Record 83.8 million Americans volunteered in a year",
+      "summary": "Nearly one in three Americans volunteered through an organisation in 2025, the highest number on record, giving 5.5 billion hours. More than half the population also helped neighbours informally, according to US Census Bureau and AmeriCorps research.",
+      "date": "2026-12-28",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+      "edition": "2026-12-29"
+    },
+    {
+      "id": "ucf-graduate-99",
+      "cat": "Community",
+      "region": "World",
+      "title": "Navy veteran graduates from university at 99",
+      "summary": "Ed Cerni left school in eighth grade to support his family, and has now become the University of Central Florida's oldest graduate. His granddaughter, who studied there too, encouraged him to finish the degree and was beside him as the crowd stood.",
+      "date": "2026-12-28",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+      "edition": "2026-12-29"
+    },
+    {
+      "id": "lake-hayes-swim",
+      "cat": "Sport",
+      "region": "NZ",
+      "title": "Swim racing returns to Lake Hayes after seven years",
+      "summary": "Swimmers took on the first Legend of Lake Hayes near Arrowtown on Sunday. Racing there stopped after 2019 because of toxic algae and E. coli, and community work to clean up the lake has helped make it swimmable again.",
+      "date": "2026-12-27",
+      "source": "Otago Daily Times",
+      "url": "https://www.odt.co.nz/otago/queenstown/a-new-chapter-for-swimming-at-lake-hayes-b955yt2x",
+      "edition": "2026-12-29"
+    },
+    {
+      "id": "la-stormwater",
+      "cat": "Environment",
+      "region": "World",
+      "title": "Los Angeles banks billions of litres of storm rain",
+      "summary": "The city captured about 3.3 billion gallons (12.5 billion litres) of rain from storms at the start of December, roughly a year's water for 40,000 households. Rain gardens, home tanks and spreading grounds that refill aquifers all help.",
+      "date": "2026-12-27",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+      "edition": "2026-12-29"
+    },
+    {
+      "id": "chariot-star-chip",
+      "cat": "Science & Space",
+      "region": "World",
+      "title": "Tiny glass chip helps telescopes see fainter stars",
+      "summary": "Astronomers combined starlight from two Californian telescopes in a piece of glass about 2 cm wide. In tests it picked up a star the older instrument could not detect.",
+      "date": "2026-12-27",
+      "source": "Earth.com",
+      "url": "https://www.earth.com/space/astronomers-merged-starlight-from-two-telescopes-using-a-glass-chip-about-an-inch-wide/",
+      "edition": "2026-12-29"
+    },
     {
       "id": "hobson-bay-boardwalk",
       "cat": "Community",
