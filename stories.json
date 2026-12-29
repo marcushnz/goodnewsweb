@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "editions": [
+    {
+      "id": "2026-12-30",
+      "label": "30 Dec",
+      "covers": "28–29 Dec",
+      "stories": [
+        {"id":"gore-new-car","cat":"Community","region":"NZ","title":"Gore rallies round a pensioner who lost his car","summary":"After Mark Boyd's car was set alight in January, the wreck was towed for free and the council waived a possible $3,500 road repair fee. An anonymous donor then gave him a new car.","date":"2026-12-29","source":"Otago Daily Times","url":"https://www.odt.co.nz/news/southland/from-the-ashes-gore-gave-back-k3j4as38"},
+        {"id":"incunest-incubators","cat":"Health","region":"World","title":"Low-cost incubators have helped more than 5,000 premature babies","summary":"The portable IncuNest costs about €350 in materials and can run off a car battery. The non-profit behind it says 305 are now in use across 37 countries, including Peru, Senegal and India.","date":"2026-12-29","source":"Good News Network","url":"https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/"},
+        {"id":"koh-libong-dugongs","cat":"Environment","region":"World","title":"More dugongs seen around a Thai island","summary":"Aerial surveys near Koh Libong put dugong numbers at about 33 in early 2026, up from a low of 10 in 2025, with several mothers and calves. Locals have brought back go-slow boat zones and are helping researchers replant seagrass.","date":"2026-12-29","source":"Mongabay","url":"https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/"},
+        {"id":"ploughing-sport-status","cat":"Sport","region":"NZ","title":"Competitive ploughing is officially recognised as a sport","summary":"Sport New Zealand has given the NZ Ploughing Association recognition status ahead of its 72nd national championships in Mid Canterbury in April. New Zealand will also host the world contest near Gore in 2029.","date":"2026-12-29","source":"Otago Daily Times","url":"https://www.odt.co.nz/canterbury/mid-canterbury/competitive-ploughing-recognised-as-a-sport-in-nz-ahead-of-national-champs-wm9wqzdk"},
+        {"id":"robinson-gosau-second","cat":"Sport","region":"NZ","title":"Alice Robinson charges from 10th to second in Austria","summary":"The Queenstown skier's superb second run earned her the 26th World Cup podium of her career, just 0.23 seconds behind the winner. It also put her on top of the season's giant slalom standings.","date":"2026-12-28","source":"Otago Daily Times","url":"https://www.odt.co.nz/sport/other-sport/queenstown-skier-alice-robinson-storms-to-second-place-at-world-cup-in-austria-fxriqbr6"},
+        {"id":"greaves-darts-last-16","cat":"Sport","region":"World","title":"Beau Greaves makes World Darts Championship history","summary":"The 22-year-old from England is the first woman to reach the tournament's last 16. She beat Jack Drayton 4-2 in London, hitting ten maximum 180s along the way.","date":"2026-12-28","source":"ABC News","url":"https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476"},
+        {"id":"earth-ocean-glint","cat":"Science & Space","region":"World","title":"Sunlight glinting off our oceans could guide the search for other Earths","summary":"A NASA spacecraft looked back from about 16 million kilometres away and picked up sunlight reflecting off Earth's seas. Knowing what that looks like could help future telescopes spot oceans on distant planets.","date":"2026-12-28","source":"SciTechDaily","url":"https://scitechdaily.com/a-glimmer-of-light-from-earth-could-help-nasa-find-another-habitable-world/"}
+      ]
+    },
     {
       "id": "2026-12-29",
       "label": "29 Dec",
