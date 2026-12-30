@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "editions": [
+    {
+      "id": "2026-12-31",
+      "label": "31 Dec",
+      "covers": "29–31 Dec",
+      "stories": [
+        {"id":"ludemann-ovarian-honours","cat":"Health","region":"NZ","title":"Mother and daughter honoured for ovarian cancer work","summary":"Jane Ludemann founded Cure Our Ovarian Cancer after being told in 2017 that she had a rare form of the disease. She and her mother, Elspeth, are both among the 182 people in the 2027 New Year Honours.","date":"2026-12-31","source":"1News","url":"https://www.1news.co.nz/2026/12/31/four-knights-three-dames-among-182-kiwis-in-2027-new-year-honours/"},
+        {"id":"williamson-knighted","cat":"Sport","region":"NZ","title":"Arise, Sir Kane Williamson","summary":"The former Black Caps captain has been knighted for services to cricket, after 33 Test centuries and the first World Test Championship title. He says he won't be asking anyone to use the 'Sir'.","date":"2026-12-31","source":"Sport Nation","url":"https://sportnation.nz/article/i-certainly-wont-be-pushing-the-title-newly-knighted-sir-kane-williamson-joins-nz-cricket-royalty"},
+        {"id":"coromandel-ferry-daily","cat":"Community","region":"NZ","title":"Auckland–Coromandel ferry is sailing daily this summer","summary":"The service came back last year after a three-year gap and now runs every day until Easter. The trip takes about two and a half hours, with a free transfer from the wharf to Coromandel Town.","date":"2026-12-30","source":"1News","url":"https://www.1news.co.nz/2026/12/30/unlocking-the-peninsula-all-aboard-the-auckland-coromandel-ferry/"},
+        {"id":"origami-sydney-hobart","cat":"Sport","region":"World","title":"New Caledonian crew's historic Sydney to Hobart win","summary":"BCI Origami took the overall title on handicap by about 10 minutes after 95 hours at sea. It is the first win for a New Caledonian crew, who finished with broken gear and only dry rations left.","date":"2026-12-30","source":"1News","url":"https://www.1news.co.nz/2026/12/30/pacific-island-crew-wins-overall-sydney-to-hobart-crown/"},
+        {"id":"allison-365-halves","cat":"Community","region":"World","title":"A half marathon every day of 2026, for a hospice","summary":"Mark Allison, from Northumberland in England, is due to finish his 365th run on New Year's Eve. He is raising money for the hospice that cared for his mother, and had passed US$10,000 by 28 December.","date":"2026-12-30","source":"Good News Network","url":"https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/"},
+        {"id":"saudi-caracals","cat":"Environment","region":"World","title":"Caracals return to a Saudi reserve after about 30 years","summary":"A male and female Arabian caracal have been moved to a vast royal reserve in the northwest, where the wild cats were last confirmed in the 1990s. They will be assessed before a gradual release.","date":"2026-12-30","source":"Good News Network","url":"https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"},
+        {"id":"v3101-cyg-brown-dwarf","cat":"Science & Space","region":"World","title":"Amateur's sky find helps solve a stellar puzzle","summary":"Japanese amateur astronomer Hideo Nishimura spotted a star system flaring in 2019. Hubble data now suggest its small, dense star is feeding on a brown dwarf, an object too light to shine like a normal star.","date":"2026-12-29","source":"SciTechDaily","url":"https://scitechdaily.com/a-white-dwarf-is-devouring-an-object-43-times-more-massive-than-jupiter/"}
+      ]
+    },
     {
       "id": "2026-12-30",
       "label": "30 Dec",
@@ -82,18 +96,6 @@
         {"id":"mistletoe-genome","cat":"Science & Space","region":"World","title":"Mistletoe earns a world record for its enormous genome","summary":"Scientists in the UK have pieced together European mistletoe's DNA, about 94 billion letters long and more than 30 times the size of ours. It's the largest genome ever assembled at chromosome scale, and it's free for any researcher to use.","date":"2026-12-23","source":"Wellcome Sanger Institute","url":"https://www.sanger.ac.uk/news_item/mistletoe-genome-claims-guinness-world-records-title/"},
         {"id":"mieza-mosaic","cat":"Science & Space","region":"World","title":"Vast mosaic found where Aristotle is thought to have taught Alexander","summary":"Archaeologists in northern Greece have uncovered a pebble mosaic of about 150 square metres, filled with twining flowers and nymphs who are half woman, half blossom. Only half has been revealed so far, with the rest to come next season.","date":"2026-12-22","source":"PBS News / AP","url":"https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great"},
         {"id":"melbourne-grasslands","cat":"Environment","region":"World","title":"Rare wildlife is returning to Melbourne's western grasslands","summary":"Fat-tailed dunnarts have been recorded for the first time in 15 years, and rare spiny rice-flowers have come up en masse. Around 50,000 native plants have gone in over two springs as the reserve is restored.","date":"2026-12-22","source":"Time Out Melbourne","url":"https://timeout.com/melbourne/news/melbournes-western-grasslands-are-seeing-the-return-of-rare-and-threatened-plant-and-animal-species-122226"}
-      ]
-    },
-    {
-      "id": "2026-12-24",
-      "label": "24 Dec",
-      "covers": "21–23 Dec",
-      "stories": [
-        {"id":"black-caps-adelaide","cat":"Sport","region":"NZ","title":"Black Caps beat Australia in a Test for the first time since 2011","summary":"A depleted New Zealand attack bowled Australia out late on a 40°C final day in Adelaide to win by 77 runs. It's their first ever Test win at Adelaide Oval and puts them 1-0 up in the series.","date":"2026-12-21","source":"Otago Daily Times / RNZ","url":"https://www.odt.co.nz/sport/cricket/black-caps-beat-australia-in-thriller-for-historic-win-in-adelaide-jsqt853r"},
-        {"id":"fiordland-ai-traps","cat":"Environment","region":"NZ","title":"AI predator alerts for Fiordland's island sanctuaries","summary":"A $250,000 gift from the Leslie Hutchins Conservation Foundation will fund AI-powered monitoring that spots predators and sends near real-time alerts by satellite. It starts on Pukenui/Anchor Island, with lessons shared to Breaksea and Chalky islands.","date":"2026-12-23","source":"Department of Conservation","url":"https://www.doc.govt.nz/news/media-releases/2026-media-releases/innovation-investment-for-fiordland-islands/"},
-        {"id":"new-species-2026","cat":"Science & Space","region":"World","title":"A new wild cat leads the year's standout new species","summary":"Science News picked six of 2026's most remarkable newly described species, led by the Andean tiger cat Leopardus tilcayo, the first new living cat species in over a century. A tiny deep-sea octopus from the Galápagos also made the list.","date":"2026-12-23","source":"Science News","url":"https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"},
-        {"id":"mrna-melanoma-review","cat":"Health","region":"World","title":"Personalised mRNA cancer vaccine put on the fast track","summary":"The US FDA has granted priority review to Merck and Moderna's tailor-made melanoma vaccine, with a decision due by June 2027. In a 1,137-patient trial, adding it to immunotherapy cut the risk of the cancer returning or death by 42%.","date":"2026-12-22","source":"Reuters","url":"https://finance.yahoo.com/healthcare/articles/us-fda-grants-priority-review-114701468.html"},
-        {"id":"india-rooftop-solar","cat":"Environment","region":"World","title":"10 million Indian households sign up for rooftop solar","summary":"India's PM Surya Ghar scheme has passed 10 million registrations, with about 100,000 home systems being added every five days. The aim is solar on 10 million rooftops by March 2027.","date":"2026-12-23","source":"Down To Earth","url":"https://www.downtoearth.org.in/energy/pm-surya-ghar-scheme-hits-10-million-registrations"}
       ]
     },
     {

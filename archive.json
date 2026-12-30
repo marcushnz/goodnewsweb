@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
+    {
+      "id": "ludemann-ovarian-honours",
+      "cat": "Health",
+      "region": "NZ",
+      "title": "Mother and daughter honoured for ovarian cancer work",
+      "summary": "Jane Ludemann founded Cure Our Ovarian Cancer after being told in 2017 that she had a rare form of the disease. She and her mother, Elspeth, are both among the 182 people in the 2027 New Year Honours.",
+      "date": "2026-12-31",
+      "source": "1News",
+      "url": "https://www.1news.co.nz/2026/12/31/four-knights-three-dames-among-182-kiwis-in-2027-new-year-honours/",
+      "edition": "2026-12-31"
+    },
+    {
+      "id": "williamson-knighted",
+      "cat": "Sport",
+      "region": "NZ",
+      "title": "Arise, Sir Kane Williamson",
+      "summary": "The former Black Caps captain has been knighted for services to cricket, after 33 Test centuries and the first World Test Championship title. He says he won't be asking anyone to use the 'Sir'.",
+      "date": "2026-12-31",
+      "source": "Sport Nation",
+      "url": "https://sportnation.nz/article/i-certainly-wont-be-pushing-the-title-newly-knighted-sir-kane-williamson-joins-nz-cricket-royalty",
+      "edition": "2026-12-31"
+    },
+    {
+      "id": "coromandel-ferry-daily",
+      "cat": "Community",
+      "region": "NZ",
+      "title": "Auckland–Coromandel ferry is sailing daily this summer",
+      "summary": "The service came back last year after a three-year gap and now runs every day until Easter. The trip takes about two and a half hours, with a free transfer from the wharf to Coromandel Town.",
+      "date": "2026-12-30",
+      "source": "1News",
+      "url": "https://www.1news.co.nz/2026/12/30/unlocking-the-peninsula-all-aboard-the-auckland-coromandel-ferry/",
+      "edition": "2026-12-31"
+    },
+    {
+      "id": "origami-sydney-hobart",
+      "cat": "Sport",
+      "region": "World",
+      "title": "New Caledonian crew's historic Sydney to Hobart win",
+      "summary": "BCI Origami took the overall title on handicap by about 10 minutes after 95 hours at sea. It is the first win for a New Caledonian crew, who finished with broken gear and only dry rations left.",
+      "date": "2026-12-30",
+      "source": "1News",
+      "url": "https://www.1news.co.nz/2026/12/30/pacific-island-crew-wins-overall-sydney-to-hobart-crown/",
+      "edition": "2026-12-31"
+    },
+    {
+      "id": "allison-365-halves",
+      "cat": "Community",
+      "region": "World",
+      "title": "A half marathon every day of 2026, for a hospice",
+      "summary": "Mark Allison, from Northumberland in England, is due to finish his 365th run on New Year's Eve. He is raising money for the hospice that cared for his mother, and had passed US$10,000 by 28 December.",
+      "date": "2026-12-30",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "edition": "2026-12-31"
+    },
+    {
+      "id": "saudi-caracals",
+      "cat": "Environment",
+      "region": "World",
+      "title": "Caracals return to a Saudi reserve after about 30 years",
+      "summary": "A male and female Arabian caracal have been moved to a vast royal reserve in the northwest, where the wild cats were last confirmed in the 1990s. They will be assessed before a gradual release.",
+      "date": "2026-12-30",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "edition": "2026-12-31"
+    },
+    {
+      "id": "v3101-cyg-brown-dwarf",
+      "cat": "Science & Space",
+      "region": "World",
+      "title": "Amateur's sky find helps solve a stellar puzzle",
+      "summary": "Japanese amateur astronomer Hideo Nishimura spotted a star system flaring in 2019. Hubble data now suggest its small, dense star is feeding on a brown dwarf, an object too light to shine like a normal star.",
+      "date": "2026-12-29",
+      "source": "SciTechDaily",
+      "url": "https://scitechdaily.com/a-white-dwarf-is-devouring-an-object-43-times-more-massive-than-jupiter/",
+      "edition": "2026-12-31"
+    },
     {
       "id": "gore-new-car",
       "cat": "Community",
