@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stories": [
+    {
+      "id": "whangarei-yacht-rally",
+      "cat": "Community",
+      "region": "NZ",
+      "title": "Round-the-world sailors make Whangārei their halfway home",
+      "summary": "Twenty-one yachts with 55 sailors from a dozen nations are spending about five months in the city during a 60,000km rally. Whangārei Marinas expects the visit to be worth $12.5 million to the local economy.",
+      "date": "2027-01-01",
+      "source": "1News",
+      "url": "https://www.1news.co.nz/2027/01/01/yacht-fleet-stops-over-in-whangarei-at-halfway-around-the-world/",
+      "edition": "2027-01-01"
+    },
+    {
+      "id": "marasinghe-ksm",
+      "cat": "Community",
+      "region": "NZ",
+      "title": "Two decades of service to Sri Lankan New Zealanders honoured",
+      "summary": "Botany Downs resident Wasantha Marasinghe receives the King's Service Medal. His voluntary work spans a charitable trust, a cricket club and a 2018 dance production that raised more than $30,000 for community causes.",
+      "date": "2026-12-31",
+      "source": "Times",
+      "url": "https://times.co.nz/homepage-top-section/east-aucklanders-named-in-2027-new-year-honours-list",
+      "edition": "2027-01-01"
+    },
+    {
+      "id": "cape-flower-reserves",
+      "cat": "Environment",
+      "region": "World",
+      "title": "South African landowners turn private land into nature reserves",
+      "summary": "More than 7,000 hectares in the Western Cape gained protection between April and December. The region has about 9,500 plant species, and roughly 70% of them grow nowhere else.",
+      "date": "2026-12-31",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "edition": "2027-01-01"
+    },
+    {
+      "id": "tucker-hotdog-trail",
+      "cat": "Community",
+      "region": "World",
+      "title": "Trail of hot dogs brings a lost dog home",
+      "summary": "Tucker bolted into the woods on a hike in New York's Adirondacks in October. Weeks later he turned up on a porch about 26km away, where a neighbour used hot dogs to coax him safely into a crate.",
+      "date": "2026-12-31",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "edition": "2027-01-01"
+    },
     {
       "id": "ludemann-ovarian-honours",
       "cat": "Health",
@@ -22,6 +66,28 @@
       "source": "Sport Nation",
       "url": "https://sportnation.nz/article/i-certainly-wont-be-pushing-the-title-newly-knighted-sir-kane-williamson-joins-nz-cricket-royalty",
       "edition": "2026-12-31"
+    },
+    {
+      "id": "brazil-deforestation-low",
+      "cat": "Environment",
+      "region": "World",
+      "title": "Forest loss falls to record lows in two Brazilian ecosystems",
+      "summary": "Satellite monitoring shows clearing fell 42% in the Amazon and 24% in the Cerrado savannah in the year to July. The area being restored grew in both, though a developing El Niño could raise fire risk in 2027.",
+      "date": "2026-12-30",
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "edition": "2027-01-01"
+    },
+    {
+      "id": "alzheimers-blood-test",
+      "cat": "Health",
+      "region": "World",
+      "title": "Blood test helps doctors get Alzheimer's diagnoses right",
+      "summary": "Among 1,194 Swedish patients, doctors' assessments alone were wrong about a quarter of the time, and the test corrected about three in four of those errors. It is for people who already have memory or thinking problems, not for general screening.",
+      "date": "2026-12-30",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "edition": "2027-01-01"
     },
     {
       "id": "coromandel-ferry-daily",

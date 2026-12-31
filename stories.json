@@ -1,18 +1,148 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "editions": [
+    {
+      "id": "2027-01-01",
+      "label": "1 Jan",
+      "covers": "30 Dec – 1 Jan",
+      "stories": [
+        {
+          "id": "whangarei-yacht-rally",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Round-the-world sailors make Whangārei their halfway home",
+          "summary": "Twenty-one yachts with 55 sailors from a dozen nations are spending about five months in the city during a 60,000km rally. Whangārei Marinas expects the visit to be worth $12.5 million to the local economy.",
+          "date": "2027-01-01",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2027/01/01/yacht-fleet-stops-over-in-whangarei-at-halfway-around-the-world/"
+        },
+        {
+          "id": "marasinghe-ksm",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Two decades of service to Sri Lankan New Zealanders honoured",
+          "summary": "Botany Downs resident Wasantha Marasinghe receives the King's Service Medal. His voluntary work spans a charitable trust, a cricket club and a 2018 dance production that raised more than $30,000 for community causes.",
+          "date": "2026-12-31",
+          "source": "Times",
+          "url": "https://times.co.nz/homepage-top-section/east-aucklanders-named-in-2027-new-year-honours-list"
+        },
+        {
+          "id": "cape-flower-reserves",
+          "cat": "Environment",
+          "region": "World",
+          "title": "South African landowners turn private land into nature reserves",
+          "summary": "More than 7,000 hectares in the Western Cape gained protection between April and December. The region has about 9,500 plant species, and roughly 70% of them grow nowhere else.",
+          "date": "2026-12-31",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/"
+        },
+        {
+          "id": "tucker-hotdog-trail",
+          "cat": "Community",
+          "region": "World",
+          "title": "Trail of hot dogs brings a lost dog home",
+          "summary": "Tucker bolted into the woods on a hike in New York's Adirondacks in October. Weeks later he turned up on a porch about 26km away, where a neighbour used hot dogs to coax him safely into a crate.",
+          "date": "2026-12-31",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/"
+        },
+        {
+          "id": "brazil-deforestation-low",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Forest loss falls to record lows in two Brazilian ecosystems",
+          "summary": "Satellite monitoring shows clearing fell 42% in the Amazon and 24% in the Cerrado savannah in the year to July. The area being restored grew in both, though a developing El Niño could raise fire risk in 2027.",
+          "date": "2026-12-30",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/"
+        },
+        {
+          "id": "alzheimers-blood-test",
+          "cat": "Health",
+          "region": "World",
+          "title": "Blood test helps doctors get Alzheimer's diagnoses right",
+          "summary": "Among 1,194 Swedish patients, doctors' assessments alone were wrong about a quarter of the time, and the test corrected about three in four of those errors. It is for people who already have memory or thinking problems, not for general screening.",
+          "date": "2026-12-30",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+        }
+      ]
+    },
     {
       "id": "2026-12-31",
       "label": "31 Dec",
       "covers": "29–31 Dec",
       "stories": [
-        {"id":"ludemann-ovarian-honours","cat":"Health","region":"NZ","title":"Mother and daughter honoured for ovarian cancer work","summary":"Jane Ludemann founded Cure Our Ovarian Cancer after being told in 2017 that she had a rare form of the disease. She and her mother, Elspeth, are both among the 182 people in the 2027 New Year Honours.","date":"2026-12-31","source":"1News","url":"https://www.1news.co.nz/2026/12/31/four-knights-three-dames-among-182-kiwis-in-2027-new-year-honours/"},
-        {"id":"williamson-knighted","cat":"Sport","region":"NZ","title":"Arise, Sir Kane Williamson","summary":"The former Black Caps captain has been knighted for services to cricket, after 33 Test centuries and the first World Test Championship title. He says he won't be asking anyone to use the 'Sir'.","date":"2026-12-31","source":"Sport Nation","url":"https://sportnation.nz/article/i-certainly-wont-be-pushing-the-title-newly-knighted-sir-kane-williamson-joins-nz-cricket-royalty"},
-        {"id":"coromandel-ferry-daily","cat":"Community","region":"NZ","title":"Auckland–Coromandel ferry is sailing daily this summer","summary":"The service came back last year after a three-year gap and now runs every day until Easter. The trip takes about two and a half hours, with a free transfer from the wharf to Coromandel Town.","date":"2026-12-30","source":"1News","url":"https://www.1news.co.nz/2026/12/30/unlocking-the-peninsula-all-aboard-the-auckland-coromandel-ferry/"},
-        {"id":"origami-sydney-hobart","cat":"Sport","region":"World","title":"New Caledonian crew's historic Sydney to Hobart win","summary":"BCI Origami took the overall title on handicap by about 10 minutes after 95 hours at sea. It is the first win for a New Caledonian crew, who finished with broken gear and only dry rations left.","date":"2026-12-30","source":"1News","url":"https://www.1news.co.nz/2026/12/30/pacific-island-crew-wins-overall-sydney-to-hobart-crown/"},
-        {"id":"allison-365-halves","cat":"Community","region":"World","title":"A half marathon every day of 2026, for a hospice","summary":"Mark Allison, from Northumberland in England, is due to finish his 365th run on New Year's Eve. He is raising money for the hospice that cared for his mother, and had passed US$10,000 by 28 December.","date":"2026-12-30","source":"Good News Network","url":"https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/"},
-        {"id":"saudi-caracals","cat":"Environment","region":"World","title":"Caracals return to a Saudi reserve after about 30 years","summary":"A male and female Arabian caracal have been moved to a vast royal reserve in the northwest, where the wild cats were last confirmed in the 1990s. They will be assessed before a gradual release.","date":"2026-12-30","source":"Good News Network","url":"https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"},
-        {"id":"v3101-cyg-brown-dwarf","cat":"Science & Space","region":"World","title":"Amateur's sky find helps solve a stellar puzzle","summary":"Japanese amateur astronomer Hideo Nishimura spotted a star system flaring in 2019. Hubble data now suggest its small, dense star is feeding on a brown dwarf, an object too light to shine like a normal star.","date":"2026-12-29","source":"SciTechDaily","url":"https://scitechdaily.com/a-white-dwarf-is-devouring-an-object-43-times-more-massive-than-jupiter/"}
+        {
+          "id": "ludemann-ovarian-honours",
+          "cat": "Health",
+          "region": "NZ",
+          "title": "Mother and daughter honoured for ovarian cancer work",
+          "summary": "Jane Ludemann founded Cure Our Ovarian Cancer after being told in 2017 that she had a rare form of the disease. She and her mother, Elspeth, are both among the 182 people in the 2027 New Year Honours.",
+          "date": "2026-12-31",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2026/12/31/four-knights-three-dames-among-182-kiwis-in-2027-new-year-honours/"
+        },
+        {
+          "id": "williamson-knighted",
+          "cat": "Sport",
+          "region": "NZ",
+          "title": "Arise, Sir Kane Williamson",
+          "summary": "The former Black Caps captain has been knighted for services to cricket, after 33 Test centuries and the first World Test Championship title. He says he won't be asking anyone to use the 'Sir'.",
+          "date": "2026-12-31",
+          "source": "Sport Nation",
+          "url": "https://sportnation.nz/article/i-certainly-wont-be-pushing-the-title-newly-knighted-sir-kane-williamson-joins-nz-cricket-royalty"
+        },
+        {
+          "id": "coromandel-ferry-daily",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Auckland–Coromandel ferry is sailing daily this summer",
+          "summary": "The service came back last year after a three-year gap and now runs every day until Easter. The trip takes about two and a half hours, with a free transfer from the wharf to Coromandel Town.",
+          "date": "2026-12-30",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2026/12/30/unlocking-the-peninsula-all-aboard-the-auckland-coromandel-ferry/"
+        },
+        {
+          "id": "origami-sydney-hobart",
+          "cat": "Sport",
+          "region": "World",
+          "title": "New Caledonian crew's historic Sydney to Hobart win",
+          "summary": "BCI Origami took the overall title on handicap by about 10 minutes after 95 hours at sea. It is the first win for a New Caledonian crew, who finished with broken gear and only dry rations left.",
+          "date": "2026-12-30",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2026/12/30/pacific-island-crew-wins-overall-sydney-to-hobart-crown/"
+        },
+        {
+          "id": "allison-365-halves",
+          "cat": "Community",
+          "region": "World",
+          "title": "A half marathon every day of 2026, for a hospice",
+          "summary": "Mark Allison, from Northumberland in England, is due to finish his 365th run on New Year's Eve. He is raising money for the hospice that cared for his mother, and had passed US$10,000 by 28 December.",
+          "date": "2026-12-30",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/"
+        },
+        {
+          "id": "saudi-caracals",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Caracals return to a Saudi reserve after about 30 years",
+          "summary": "A male and female Arabian caracal have been moved to a vast royal reserve in the northwest, where the wild cats were last confirmed in the 1990s. They will be assessed before a gradual release.",
+          "date": "2026-12-30",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"
+        },
+        {
+          "id": "v3101-cyg-brown-dwarf",
+          "cat": "Science & Space",
+          "region": "World",
+          "title": "Amateur's sky find helps solve a stellar puzzle",
+          "summary": "Japanese amateur astronomer Hideo Nishimura spotted a star system flaring in 2019. Hubble data now suggest its small, dense star is feeding on a brown dwarf, an object too light to shine like a normal star.",
+          "date": "2026-12-29",
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/a-white-dwarf-is-devouring-an-object-43-times-more-massive-than-jupiter/"
+        }
       ]
     },
     {
@@ -20,13 +150,76 @@
       "label": "30 Dec",
       "covers": "28–29 Dec",
       "stories": [
-        {"id":"gore-new-car","cat":"Community","region":"NZ","title":"Gore rallies round a pensioner who lost his car","summary":"After Mark Boyd's car was set alight in January, the wreck was towed for free and the council waived a possible $3,500 road repair fee. An anonymous donor then gave him a new car.","date":"2026-12-29","source":"Otago Daily Times","url":"https://www.odt.co.nz/news/southland/from-the-ashes-gore-gave-back-k3j4as38"},
-        {"id":"incunest-incubators","cat":"Health","region":"World","title":"Low-cost incubators have helped more than 5,000 premature babies","summary":"The portable IncuNest costs about €350 in materials and can run off a car battery. The non-profit behind it says 305 are now in use across 37 countries, including Peru, Senegal and India.","date":"2026-12-29","source":"Good News Network","url":"https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/"},
-        {"id":"koh-libong-dugongs","cat":"Environment","region":"World","title":"More dugongs seen around a Thai island","summary":"Aerial surveys near Koh Libong put dugong numbers at about 33 in early 2026, up from a low of 10 in 2025, with several mothers and calves. Locals have brought back go-slow boat zones and are helping researchers replant seagrass.","date":"2026-12-29","source":"Mongabay","url":"https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/"},
-        {"id":"ploughing-sport-status","cat":"Sport","region":"NZ","title":"Competitive ploughing is officially recognised as a sport","summary":"Sport New Zealand has given the NZ Ploughing Association recognition status ahead of its 72nd national championships in Mid Canterbury in April. New Zealand will also host the world contest near Gore in 2029.","date":"2026-12-29","source":"Otago Daily Times","url":"https://www.odt.co.nz/canterbury/mid-canterbury/competitive-ploughing-recognised-as-a-sport-in-nz-ahead-of-national-champs-wm9wqzdk"},
-        {"id":"robinson-gosau-second","cat":"Sport","region":"NZ","title":"Alice Robinson charges from 10th to second in Austria","summary":"The Queenstown skier's superb second run earned her the 26th World Cup podium of her career, just 0.23 seconds behind the winner. It also put her on top of the season's giant slalom standings.","date":"2026-12-28","source":"Otago Daily Times","url":"https://www.odt.co.nz/sport/other-sport/queenstown-skier-alice-robinson-storms-to-second-place-at-world-cup-in-austria-fxriqbr6"},
-        {"id":"greaves-darts-last-16","cat":"Sport","region":"World","title":"Beau Greaves makes World Darts Championship history","summary":"The 22-year-old from England is the first woman to reach the tournament's last 16. She beat Jack Drayton 4-2 in London, hitting ten maximum 180s along the way.","date":"2026-12-28","source":"ABC News","url":"https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476"},
-        {"id":"earth-ocean-glint","cat":"Science & Space","region":"World","title":"Sunlight glinting off our oceans could guide the search for other Earths","summary":"A NASA spacecraft looked back from about 16 million kilometres away and picked up sunlight reflecting off Earth's seas. Knowing what that looks like could help future telescopes spot oceans on distant planets.","date":"2026-12-28","source":"SciTechDaily","url":"https://scitechdaily.com/a-glimmer-of-light-from-earth-could-help-nasa-find-another-habitable-world/"}
+        {
+          "id": "gore-new-car",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Gore rallies round a pensioner who lost his car",
+          "summary": "After Mark Boyd's car was set alight in January, the wreck was towed for free and the council waived a possible $3,500 road repair fee. An anonymous donor then gave him a new car.",
+          "date": "2026-12-29",
+          "source": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/news/southland/from-the-ashes-gore-gave-back-k3j4as38"
+        },
+        {
+          "id": "incunest-incubators",
+          "cat": "Health",
+          "region": "World",
+          "title": "Low-cost incubators have helped more than 5,000 premature babies",
+          "summary": "The portable IncuNest costs about €350 in materials and can run off a car battery. The non-profit behind it says 305 are now in use across 37 countries, including Peru, Senegal and India.",
+          "date": "2026-12-29",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/"
+        },
+        {
+          "id": "koh-libong-dugongs",
+          "cat": "Environment",
+          "region": "World",
+          "title": "More dugongs seen around a Thai island",
+          "summary": "Aerial surveys near Koh Libong put dugong numbers at about 33 in early 2026, up from a low of 10 in 2025, with several mothers and calves. Locals have brought back go-slow boat zones and are helping researchers replant seagrass.",
+          "date": "2026-12-29",
+          "source": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/"
+        },
+        {
+          "id": "ploughing-sport-status",
+          "cat": "Sport",
+          "region": "NZ",
+          "title": "Competitive ploughing is officially recognised as a sport",
+          "summary": "Sport New Zealand has given the NZ Ploughing Association recognition status ahead of its 72nd national championships in Mid Canterbury in April. New Zealand will also host the world contest near Gore in 2029.",
+          "date": "2026-12-29",
+          "source": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/canterbury/mid-canterbury/competitive-ploughing-recognised-as-a-sport-in-nz-ahead-of-national-champs-wm9wqzdk"
+        },
+        {
+          "id": "robinson-gosau-second",
+          "cat": "Sport",
+          "region": "NZ",
+          "title": "Alice Robinson charges from 10th to second in Austria",
+          "summary": "The Queenstown skier's superb second run earned her the 26th World Cup podium of her career, just 0.23 seconds behind the winner. It also put her on top of the season's giant slalom standings.",
+          "date": "2026-12-28",
+          "source": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/sport/other-sport/queenstown-skier-alice-robinson-storms-to-second-place-at-world-cup-in-austria-fxriqbr6"
+        },
+        {
+          "id": "greaves-darts-last-16",
+          "cat": "Sport",
+          "region": "World",
+          "title": "Beau Greaves makes World Darts Championship history",
+          "summary": "The 22-year-old from England is the first woman to reach the tournament's last 16. She beat Jack Drayton 4-2 in London, hitting ten maximum 180s along the way.",
+          "date": "2026-12-28",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476"
+        },
+        {
+          "id": "earth-ocean-glint",
+          "cat": "Science & Space",
+          "region": "World",
+          "title": "Sunlight glinting off our oceans could guide the search for other Earths",
+          "summary": "A NASA spacecraft looked back from about 16 million kilometres away and picked up sunlight reflecting off Earth's seas. Knowing what that looks like could help future telescopes spot oceans on distant planets.",
+          "date": "2026-12-28",
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/a-glimmer-of-light-from-earth-could-help-nasa-find-another-habitable-world/"
+        }
       ]
     },
     {
@@ -34,13 +227,76 @@
       "label": "29 Dec",
       "covers": "27–28 Dec",
       "stories": [
-        {"id":"lake-hayes-swim","cat":"Sport","region":"NZ","title":"Swim racing returns to Lake Hayes after seven years","summary":"Swimmers took on the first Legend of Lake Hayes near Arrowtown on Sunday. Racing there stopped after 2019 because of toxic algae and E. coli, and community work to clean up the lake has helped make it swimmable again.","date":"2026-12-27","source":"Otago Daily Times","url":"https://www.odt.co.nz/otago/queenstown/a-new-chapter-for-swimming-at-lake-hayes-b955yt2x"},
-        {"id":"kaiteriteri-orcas","cat":"Environment","region":"NZ","title":"Orcas delight swimmers at Kaiteriteri","summary":"Two orcas cruised close to the sand at Breaker Bay on Monday afternoon while their mother stayed further out. If you are lucky enough to see orcas, the advice is to keep at least 50 metres away.","date":"2026-12-28","source":"1News","url":"https://www.1news.co.nz/2026/12/28/beachgoers-delight-as-orcas-grace-beach-in-kaiteriteri/"},
-        {"id":"big-catch-up-vaccines","cat":"Health","region":"World","title":"Catch-up vaccine drive reaches more than 21 million children","summary":"A campaign in 36 countries gave over 150 million doses to children who missed out during the pandemic. It features in a World Health Organization look back at 2026, along with eight countries certified free of trachoma, an eye disease that can cause blindness.","date":"2026-12-28","source":"UN News via The Manila Times","url":"https://www.manilatimes.net/2026/12/28/world/un-news/12-reasons-to-be-optimistic-about-global-health-in-2026/2498048"},
-        {"id":"us-volunteering-record","cat":"Community","region":"World","title":"Record 83.8 million Americans volunteered in a year","summary":"Nearly one in three Americans volunteered through an organisation in 2025, the highest number on record, giving 5.5 billion hours. More than half the population also helped neighbours informally, according to US Census Bureau and AmeriCorps research.","date":"2026-12-28","source":"Good News Network","url":"https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/"},
-        {"id":"ucf-graduate-99","cat":"Community","region":"World","title":"Navy veteran graduates from university at 99","summary":"Ed Cerni left school in eighth grade to support his family, and has now become the University of Central Florida's oldest graduate. His granddaughter, who studied there too, encouraged him to finish the degree and was beside him as the crowd stood.","date":"2026-12-28","source":"Good News Network","url":"https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/"},
-        {"id":"la-stormwater","cat":"Environment","region":"World","title":"Los Angeles banks billions of litres of storm rain","summary":"The city captured about 3.3 billion gallons (12.5 billion litres) of rain from storms at the start of December, roughly a year's water for 40,000 households. Rain gardens, home tanks and spreading grounds that refill aquifers all help.","date":"2026-12-27","source":"Good News Network","url":"https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/"},
-        {"id":"chariot-star-chip","cat":"Science & Space","region":"World","title":"Tiny glass chip helps telescopes see fainter stars","summary":"Astronomers combined starlight from two Californian telescopes in a piece of glass about 2 cm wide. In tests it picked up a star the older instrument could not detect.","date":"2026-12-27","source":"Earth.com","url":"https://www.earth.com/space/astronomers-merged-starlight-from-two-telescopes-using-a-glass-chip-about-an-inch-wide/"}
+        {
+          "id": "lake-hayes-swim",
+          "cat": "Sport",
+          "region": "NZ",
+          "title": "Swim racing returns to Lake Hayes after seven years",
+          "summary": "Swimmers took on the first Legend of Lake Hayes near Arrowtown on Sunday. Racing there stopped after 2019 because of toxic algae and E. coli, and community work to clean up the lake has helped make it swimmable again.",
+          "date": "2026-12-27",
+          "source": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/otago/queenstown/a-new-chapter-for-swimming-at-lake-hayes-b955yt2x"
+        },
+        {
+          "id": "kaiteriteri-orcas",
+          "cat": "Environment",
+          "region": "NZ",
+          "title": "Orcas delight swimmers at Kaiteriteri",
+          "summary": "Two orcas cruised close to the sand at Breaker Bay on Monday afternoon while their mother stayed further out. If you are lucky enough to see orcas, the advice is to keep at least 50 metres away.",
+          "date": "2026-12-28",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2026/12/28/beachgoers-delight-as-orcas-grace-beach-in-kaiteriteri/"
+        },
+        {
+          "id": "big-catch-up-vaccines",
+          "cat": "Health",
+          "region": "World",
+          "title": "Catch-up vaccine drive reaches more than 21 million children",
+          "summary": "A campaign in 36 countries gave over 150 million doses to children who missed out during the pandemic. It features in a World Health Organization look back at 2026, along with eight countries certified free of trachoma, an eye disease that can cause blindness.",
+          "date": "2026-12-28",
+          "source": "UN News via The Manila Times",
+          "url": "https://www.manilatimes.net/2026/12/28/world/un-news/12-reasons-to-be-optimistic-about-global-health-in-2026/2498048"
+        },
+        {
+          "id": "us-volunteering-record",
+          "cat": "Community",
+          "region": "World",
+          "title": "Record 83.8 million Americans volunteered in a year",
+          "summary": "Nearly one in three Americans volunteered through an organisation in 2025, the highest number on record, giving 5.5 billion hours. More than half the population also helped neighbours informally, according to US Census Bureau and AmeriCorps research.",
+          "date": "2026-12-28",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/"
+        },
+        {
+          "id": "ucf-graduate-99",
+          "cat": "Community",
+          "region": "World",
+          "title": "Navy veteran graduates from university at 99",
+          "summary": "Ed Cerni left school in eighth grade to support his family, and has now become the University of Central Florida's oldest graduate. His granddaughter, who studied there too, encouraged him to finish the degree and was beside him as the crowd stood.",
+          "date": "2026-12-28",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/"
+        },
+        {
+          "id": "la-stormwater",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Los Angeles banks billions of litres of storm rain",
+          "summary": "The city captured about 3.3 billion gallons (12.5 billion litres) of rain from storms at the start of December, roughly a year's water for 40,000 households. Rain gardens, home tanks and spreading grounds that refill aquifers all help.",
+          "date": "2026-12-27",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/"
+        },
+        {
+          "id": "chariot-star-chip",
+          "cat": "Science & Space",
+          "region": "World",
+          "title": "Tiny glass chip helps telescopes see fainter stars",
+          "summary": "Astronomers combined starlight from two Californian telescopes in a piece of glass about 2 cm wide. In tests it picked up a star the older instrument could not detect.",
+          "date": "2026-12-27",
+          "source": "Earth.com",
+          "url": "https://www.earth.com/space/astronomers-merged-starlight-from-two-telescopes-using-a-glass-chip-about-an-inch-wide/"
+        }
       ]
     },
     {
@@ -48,12 +304,66 @@
       "label": "28 Dec",
       "covers": "25–27 Dec",
       "stories": [
-        {"id":"hobson-bay-boardwalk","cat":"Community","region":"NZ","title":"Auckland's 7km path from Glen Innes towards the waterfront is finished","summary":"An 870-metre boardwalk beside Hobson Bay has filled the last gap in Te Ara ki Uta ki Tai, a shared walking and cycling path begun in 2015. The new section has a lookout and artworks, and the route links three train stations.","date":"2026-12-27","source":"1News","url":"https://www.1news.co.nz/2026/12/27/final-stretch-of-7km-auckland-walking-and-cycling-path-opens/"},
-        {"id":"whangarei-search-safe","cat":"Community","region":"NZ","title":"Missing Northland woman found safe after Christmas search","summary":"A 79-year-old missing since Christmas Eve was found safe on Boxing Day evening. Land Search and Rescue volunteers, a helicopter crew and locals had searched through the holiday, and her family thanked the community for finding her.","date":"2026-12-27","source":"NZ Police via LiveNews","url":"https://livenews.co.nz/2026/12/27/missing-person-jenny-antunovic-located/"},
-        {"id":"essex-shorebirds","cat":"Environment","region":"World","title":"Beach-nesting birds bounce back on the Essex coast","summary":"Fifteen of 32 ringed plover nests succeeded this year, producing 35 chicks, compared with just one successful nest in 2023. Essex Wildlife Trust also recorded its first fledged little tern in eight years and the return of a wasp unseen there for 17.","date":"2026-12-27","source":"Yahoo News UK / Echo","url":"https://uk.news.yahoo.com/rare-discoveries-nature-reopening-essex-040000006.html"},
-        {"id":"bennu-phosphorus","cat":"Science & Space","region":"World","title":"Asteroid sample holds another of life's key ingredients","summary":"Two research teams have found phosphorus-bearing molecules in material NASA brought back from asteroid Bennu, including the type of chemical bond that holds DNA together. It adds to the amino acids, sugars and DNA bases already found in the sample.","date":"2026-12-26","source":"SciTechDaily / University of Arizona","url":"https://scitechdaily.com/asteroid-bennu-sample-reveals-a-missing-chemical-ingredient-for-life/"},
-        {"id":"wisconsin-free-tuition","cat":"Community","region":"World","title":"Free university tuition for more Wisconsin families","summary":"The University of Wisconsin–Madison will cover tuition and fees for new in-state students whose families earn US$100,000 or less. The scheme, paid for from the university's own resources, has already helped 8,462 students since 2018.","date":"2026-12-26","source":"Good News Network","url":"https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/"},
-        {"id":"pelican-lake-ladder","cat":"Community","region":"World","title":"Couple's ladder rescues two people from a car in an icy lake","summary":"Driving home by back roads in a Minnesota snowstorm, Gabby and Andrew Ryski came across a car that had broken through lake ice. Andrew stretched the ladder from his truck out to it, and both people on board crossed to shore unhurt.","date":"2026-12-25","source":"CNN via CP24","url":"https://www.cp24.com/news/world/2026/12/25/good-samaritans-rescue-people-from-car-in-frozen-lake/"}
+        {
+          "id": "hobson-bay-boardwalk",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Auckland's 7km path from Glen Innes towards the waterfront is finished",
+          "summary": "An 870-metre boardwalk beside Hobson Bay has filled the last gap in Te Ara ki Uta ki Tai, a shared walking and cycling path begun in 2015. The new section has a lookout and artworks, and the route links three train stations.",
+          "date": "2026-12-27",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2026/12/27/final-stretch-of-7km-auckland-walking-and-cycling-path-opens/"
+        },
+        {
+          "id": "whangarei-search-safe",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Missing Northland woman found safe after Christmas search",
+          "summary": "A 79-year-old missing since Christmas Eve was found safe on Boxing Day evening. Land Search and Rescue volunteers, a helicopter crew and locals had searched through the holiday, and her family thanked the community for finding her.",
+          "date": "2026-12-27",
+          "source": "NZ Police via LiveNews",
+          "url": "https://livenews.co.nz/2026/12/27/missing-person-jenny-antunovic-located/"
+        },
+        {
+          "id": "essex-shorebirds",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Beach-nesting birds bounce back on the Essex coast",
+          "summary": "Fifteen of 32 ringed plover nests succeeded this year, producing 35 chicks, compared with just one successful nest in 2023. Essex Wildlife Trust also recorded its first fledged little tern in eight years and the return of a wasp unseen there for 17.",
+          "date": "2026-12-27",
+          "source": "Yahoo News UK / Echo",
+          "url": "https://uk.news.yahoo.com/rare-discoveries-nature-reopening-essex-040000006.html"
+        },
+        {
+          "id": "bennu-phosphorus",
+          "cat": "Science & Space",
+          "region": "World",
+          "title": "Asteroid sample holds another of life's key ingredients",
+          "summary": "Two research teams have found phosphorus-bearing molecules in material NASA brought back from asteroid Bennu, including the type of chemical bond that holds DNA together. It adds to the amino acids, sugars and DNA bases already found in the sample.",
+          "date": "2026-12-26",
+          "source": "SciTechDaily / University of Arizona",
+          "url": "https://scitechdaily.com/asteroid-bennu-sample-reveals-a-missing-chemical-ingredient-for-life/"
+        },
+        {
+          "id": "wisconsin-free-tuition",
+          "cat": "Community",
+          "region": "World",
+          "title": "Free university tuition for more Wisconsin families",
+          "summary": "The University of Wisconsin–Madison will cover tuition and fees for new in-state students whose families earn US$100,000 or less. The scheme, paid for from the university's own resources, has already helped 8,462 students since 2018.",
+          "date": "2026-12-26",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/"
+        },
+        {
+          "id": "pelican-lake-ladder",
+          "cat": "Community",
+          "region": "World",
+          "title": "Couple's ladder rescues two people from a car in an icy lake",
+          "summary": "Driving home by back roads in a Minnesota snowstorm, Gabby and Andrew Ryski came across a car that had broken through lake ice. Andrew stretched the ladder from his truck out to it, and both people on board crossed to shore unhurt.",
+          "date": "2026-12-25",
+          "source": "CNN via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/25/good-samaritans-rescue-people-from-car-in-frozen-lake/"
+        }
       ]
     },
     {
@@ -61,13 +371,76 @@
       "label": "27 Dec",
       "covers": "24–26 Dec",
       "stories": [
-        {"id":"manava-midnight","cat":"Community","region":"NZ","title":"Free Pacific celebration to welcome 2027 in central Auckland","summary":"Mānava Midnight will fill Aotea Square on New Year's Eve with a line-up curated by musician Ladi6, champion fireknife dancers and more than 20 market stalls. Trains will also run on New Year's Eve for the first time since 2019.","date":"2026-12-25","source":"1News","url":"https://www.1news.co.nz/2026/12/25/aucklands-300k-pacific-celebration-to-welcome-2027/"},
-        {"id":"wanaka-haircuts","cat":"Community","region":"NZ","title":"Wānaka man swaps haircuts for Christmas donations","summary":"Jake Jolly cut hair in return for charitable donations and took on odd jobs around town. The effort paid for an $850 supermarket card, which he has now handed over.","date":"2026-12-26","source":"Otago Daily Times","url":"https://odt.co.nz/otago/wanaka/jolly-man-spreads-christmas-cheer-pei1xw4j"},
-        {"id":"meals-on-wheels-75","cat":"Community","region":"NZ","title":"Meals on Wheels marks 75 years with Christmas deliveries","summary":"Red Cross volunteers in Christchurch were set to take hot meals to people's doors on Christmas Day, one of them for the sixth year. The City Mission also prepared 1,800 food parcels, enough for about 7,000 people.","date":"2026-12-25","source":"Chris Lynch Media","url":"https://www.chrislynchmedia.com/news-items/christchurch-celebrates-christmas-day-with-community-spirit-and-generosity/"},
-        {"id":"eu-renewables-half","cat":"Environment","region":"World","title":"Renewables made just over half of the EU's electricity last quarter","summary":"Clean sources supplied 50.7% of EU power from July to September, up from 49.6% a year earlier. Solar did most of the lifting, with output about 22% higher than the previous summer.","date":"2026-12-26","source":"IntelliNews via Yahoo News","url":"https://www.yahoo.com/news/science/articles/solar-lifts-renewables-above-half-135123775.html"},
-        {"id":"canary-loggerheads","cat":"Environment","region":"World","title":"Turtles raised in care for 16 years are thriving at sea","summary":"Three loggerheads released in early December from the Fuerteventura beach where they hatched in 2010 are already ranging widely, one of them more than 400 km in two weeks. Satellite trackers let the public follow along.","date":"2026-12-25","source":"The Olive Press","url":"https://www.theolivepress.es/spain-news/2026/12/25/fuerteventura-turtles/"},
-        {"id":"sock-kid","cat":"Community","region":"World","title":"Kentucky teen wraps up a decade of collecting warm clothes","summary":"At seven, he noticed a homeless man with a hole in his sock and spent $40 of his paper-round savings on new pairs to give away. Ten years on, his yearly drive has gathered more than 20,000 winter items.","date":"2026-12-25","source":"Good News Network","url":"https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"},
-        {"id":"pygmy-hippo-calf","cat":"Environment","region":"World","title":"Endangered pygmy hippo born just before Christmas","summary":"A healthy 13-pound (about 6 kg) male calf arrived at Virginia's Metro Richmond Zoo on 21 December. Fewer than 2,500 adult pygmy hippos are thought to remain in the wild.","date":"2026-12-24","source":"WGME","url":"https://wgme.com/news/nation-world/rare-hippo-born-days-before-christmas-at-virginia-zoo"}
+        {
+          "id": "manava-midnight",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Free Pacific celebration to welcome 2027 in central Auckland",
+          "summary": "Mānava Midnight will fill Aotea Square on New Year's Eve with a line-up curated by musician Ladi6, champion fireknife dancers and more than 20 market stalls. Trains will also run on New Year's Eve for the first time since 2019.",
+          "date": "2026-12-25",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2026/12/25/aucklands-300k-pacific-celebration-to-welcome-2027/"
+        },
+        {
+          "id": "wanaka-haircuts",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Wānaka man swaps haircuts for Christmas donations",
+          "summary": "Jake Jolly cut hair in return for charitable donations and took on odd jobs around town. The effort paid for an $850 supermarket card, which he has now handed over.",
+          "date": "2026-12-26",
+          "source": "Otago Daily Times",
+          "url": "https://odt.co.nz/otago/wanaka/jolly-man-spreads-christmas-cheer-pei1xw4j"
+        },
+        {
+          "id": "meals-on-wheels-75",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Meals on Wheels marks 75 years with Christmas deliveries",
+          "summary": "Red Cross volunteers in Christchurch were set to take hot meals to people's doors on Christmas Day, one of them for the sixth year. The City Mission also prepared 1,800 food parcels, enough for about 7,000 people.",
+          "date": "2026-12-25",
+          "source": "Chris Lynch Media",
+          "url": "https://www.chrislynchmedia.com/news-items/christchurch-celebrates-christmas-day-with-community-spirit-and-generosity/"
+        },
+        {
+          "id": "eu-renewables-half",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Renewables made just over half of the EU's electricity last quarter",
+          "summary": "Clean sources supplied 50.7% of EU power from July to September, up from 49.6% a year earlier. Solar did most of the lifting, with output about 22% higher than the previous summer.",
+          "date": "2026-12-26",
+          "source": "IntelliNews via Yahoo News",
+          "url": "https://www.yahoo.com/news/science/articles/solar-lifts-renewables-above-half-135123775.html"
+        },
+        {
+          "id": "canary-loggerheads",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Turtles raised in care for 16 years are thriving at sea",
+          "summary": "Three loggerheads released in early December from the Fuerteventura beach where they hatched in 2010 are already ranging widely, one of them more than 400 km in two weeks. Satellite trackers let the public follow along.",
+          "date": "2026-12-25",
+          "source": "The Olive Press",
+          "url": "https://www.theolivepress.es/spain-news/2026/12/25/fuerteventura-turtles/"
+        },
+        {
+          "id": "sock-kid",
+          "cat": "Community",
+          "region": "World",
+          "title": "Kentucky teen wraps up a decade of collecting warm clothes",
+          "summary": "At seven, he noticed a homeless man with a hole in his sock and spent $40 of his paper-round savings on new pairs to give away. Ten years on, his yearly drive has gathered more than 20,000 winter items.",
+          "date": "2026-12-25",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"
+        },
+        {
+          "id": "pygmy-hippo-calf",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Endangered pygmy hippo born just before Christmas",
+          "summary": "A healthy 13-pound (about 6 kg) male calf arrived at Virginia's Metro Richmond Zoo on 21 December. Fewer than 2,500 adult pygmy hippos are thought to remain in the wild.",
+          "date": "2026-12-24",
+          "source": "WGME",
+          "url": "https://wgme.com/news/nation-world/rare-hippo-born-days-before-christmas-at-virginia-zoo"
+        }
       ]
     },
     {
@@ -75,27 +448,76 @@
       "label": "26 Dec",
       "covers": "23–25 Dec",
       "stories": [
-        {"id":"whanganui-awa-educator","cat":"Environment","region":"NZ","title":"Young Whanganui educator honoured for her work on local waterways","summary":"Timara Wallace, 24, has won a Taranaki Regional Council environmental award for improving water quality. Her work has included river monitoring, wānanga and time with kura across Ngā Rauru Kītahi.","date":"2026-12-25","source":"Te Ao Māori News","url":"https://www.teaonews.co.nz/2026/12/25/the-whanganui-wahine-inspiring-rangatahi-to-care-for-their-awa/"},
-        {"id":"otara-block-lights","cat":"Community","region":"NZ","title":"Ōtara neighbours turn their streets into a free Christmas light show","summary":"What began with neighbours around Cooper Crescent now covers several streets, with home-made displays and front-yard food stalls. This year it drew visitors from as far away as Pukekohe.","date":"2026-12-25","source":"1News","url":"https://www.1news.co.nz/2026/12/25/otara-flavour-christmas-lights-up-in-south-auckland/"},
-        {"id":"kaihu-river-rangatahi","cat":"Environment","region":"NZ","title":"Northland rangatahi help bring the Kaihu River back to health","summary":"A youth-focused project backed by a $20,000 Foundation North grant involves more than 3,600 native plants and seven wānanga. Young people are learning to read the river's health and spot the places that need restoring.","date":"2026-12-23","source":"Te Ao Māori News","url":"https://www.teaonews.co.nz/2026/12/23/northland-rangatahi-receive-20000-grant-to-help-restore-the-kaihu-river/"},
-        {"id":"seoul-otters","cat":"Environment","region":"World","title":"Otters are thriving again in the heart of Seoul","summary":"Eurasian otters vanished from the city's stretch of the Han River in the 1980s, and just one was recorded in 2016. After years of swapping concrete banks for natural ones, this year's count found 27.","date":"2026-12-24","source":"Good News Network","url":"https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"},
-        {"id":"nicu-twins-home","cat":"Health","region":"World","title":"Twins born at 23 weeks share their first Christmas at home","summary":"The Texas brothers each weighed about 700 grams at birth, and one spent 509 days in intensive care before going home in May. They turn two on 27 December.","date":"2026-12-24","source":"Good News Network","url":"https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"},
-        {"id":"ancient-trees-app","cat":"Community","region":"World","title":"An app for finding remarkable old trees near you","summary":"A designer had the idea while walking through Lisbon, and people in dozens of countries have since added thousands of trees. The map points you to ancient or quirky ones worth going out of your way for.","date":"2026-12-24","source":"Good News Network","url":"https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/"},
-        {"id":"curiosity-record","cat":"Science & Space","region":"World","title":"Curiosity becomes the longest-working rover on Mars","summary":"NASA's rover reached its 5,112th Martian day on 23 December, one more than Opportunity managed. It landed in 2012 and is still exploring Gale Crater.","date":"2026-12-23","source":"NASA","url":"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"}
-      ]
-    },
-    {
-      "id": "2026-12-25",
-      "label": "25 Dec",
-      "covers": "22–24 Dec",
-      "stories": [
-        {"id":"kea-sunshine","cat":"Science & Space","region":"NZ","title":"Kea 'laugh' four times as often when the sun is out","summary":"University of Canterbury researchers found wild kea make their laughter-like warble about four times more in sunshine than under cloud, even when they aren't playing. It's a hint that good weather may lift a parrot's mood too.","date":"2026-12-22","source":"University of Canterbury","url":"https://www.canterbury.ac.nz/news-and-events/news/2026/laughing-mountain-parrots-find-their-place-in-the-sun-"},
-        {"id":"loxsat-mahia","cat":"Science & Space","region":"NZ","title":"Mahia launch puts a space refuelling test into orbit","summary":"A Rocket Lab Electron lifted off from the Mahia Peninsula carrying LOXSAT, a NASA-backed mission built by Eta Space. Over a planned nine months it will practise storing and moving liquid oxygen in orbit, a step towards refuelling craft bound for the Moon and Mars.","date":"2026-12-23","source":"NASA","url":"https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"},
-        {"id":"white-ferns-sweep","cat":"Sport","region":"NZ","title":"White Ferns finish unbeaten in both series against Bangladesh","summary":"A five-wicket win in Mt Maunganui wrapped up the one-day series for Melie Kerr's side. They had already won all three T20 internationals.","date":"2026-12-24","source":"1News","url":"https://www.1news.co.nz/2026/12/24/white-ferns-captain-melie-kerr-impressed-after-bangladesh-series-win/"},
-        {"id":"chimp-pacemaker","cat":"Health","region":"World","title":"Roger the chimpanzee is thriving after a world-first pacemaker","summary":"Vets threaded a tiny wireless pacemaker into the heart of a 35-year-old chimp at a Florida sanctuary after he developed complete heart block. Months on from the August operation he has fully recovered and is back leading his group.","date":"2026-12-23","source":"CBS News Detroit / AP","url":"https://www.cbsnews.com/detroit/news/florida-chimpanzee-receives-lifesaving-pacemaker/"},
-        {"id":"mistletoe-genome","cat":"Science & Space","region":"World","title":"Mistletoe earns a world record for its enormous genome","summary":"Scientists in the UK have pieced together European mistletoe's DNA, about 94 billion letters long and more than 30 times the size of ours. It's the largest genome ever assembled at chromosome scale, and it's free for any researcher to use.","date":"2026-12-23","source":"Wellcome Sanger Institute","url":"https://www.sanger.ac.uk/news_item/mistletoe-genome-claims-guinness-world-records-title/"},
-        {"id":"mieza-mosaic","cat":"Science & Space","region":"World","title":"Vast mosaic found where Aristotle is thought to have taught Alexander","summary":"Archaeologists in northern Greece have uncovered a pebble mosaic of about 150 square metres, filled with twining flowers and nymphs who are half woman, half blossom. Only half has been revealed so far, with the rest to come next season.","date":"2026-12-22","source":"PBS News / AP","url":"https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great"},
-        {"id":"melbourne-grasslands","cat":"Environment","region":"World","title":"Rare wildlife is returning to Melbourne's western grasslands","summary":"Fat-tailed dunnarts have been recorded for the first time in 15 years, and rare spiny rice-flowers have come up en masse. Around 50,000 native plants have gone in over two springs as the reserve is restored.","date":"2026-12-22","source":"Time Out Melbourne","url":"https://timeout.com/melbourne/news/melbournes-western-grasslands-are-seeing-the-return-of-rare-and-threatened-plant-and-animal-species-122226"}
+        {
+          "id": "whanganui-awa-educator",
+          "cat": "Environment",
+          "region": "NZ",
+          "title": "Young Whanganui educator honoured for her work on local waterways",
+          "summary": "Timara Wallace, 24, has won a Taranaki Regional Council environmental award for improving water quality. Her work has included river monitoring, wānanga and time with kura across Ngā Rauru Kītahi.",
+          "date": "2026-12-25",
+          "source": "Te Ao Māori News",
+          "url": "https://www.teaonews.co.nz/2026/12/25/the-whanganui-wahine-inspiring-rangatahi-to-care-for-their-awa/"
+        },
+        {
+          "id": "otara-block-lights",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Ōtara neighbours turn their streets into a free Christmas light show",
+          "summary": "What began with neighbours around Cooper Crescent now covers several streets, with home-made displays and front-yard food stalls. This year it drew visitors from as far away as Pukekohe.",
+          "date": "2026-12-25",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2026/12/25/otara-flavour-christmas-lights-up-in-south-auckland/"
+        },
+        {
+          "id": "kaihu-river-rangatahi",
+          "cat": "Environment",
+          "region": "NZ",
+          "title": "Northland rangatahi help bring the Kaihu River back to health",
+          "summary": "A youth-focused project backed by a $20,000 Foundation North grant involves more than 3,600 native plants and seven wānanga. Young people are learning to read the river's health and spot the places that need restoring.",
+          "date": "2026-12-23",
+          "source": "Te Ao Māori News",
+          "url": "https://www.teaonews.co.nz/2026/12/23/northland-rangatahi-receive-20000-grant-to-help-restore-the-kaihu-river/"
+        },
+        {
+          "id": "seoul-otters",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Otters are thriving again in the heart of Seoul",
+          "summary": "Eurasian otters vanished from the city's stretch of the Han River in the 1980s, and just one was recorded in 2016. After years of swapping concrete banks for natural ones, this year's count found 27.",
+          "date": "2026-12-24",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"
+        },
+        {
+          "id": "nicu-twins-home",
+          "cat": "Health",
+          "region": "World",
+          "title": "Twins born at 23 weeks share their first Christmas at home",
+          "summary": "The Texas brothers each weighed about 700 grams at birth, and one spent 509 days in intensive care before going home in May. They turn two on 27 December.",
+          "date": "2026-12-24",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"
+        },
+        {
+          "id": "ancient-trees-app",
+          "cat": "Community",
+          "region": "World",
+          "title": "An app for finding remarkable old trees near you",
+          "summary": "A designer had the idea while walking through Lisbon, and people in dozens of countries have since added thousands of trees. The map points you to ancient or quirky ones worth going out of your way for.",
+          "date": "2026-12-24",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/"
+        },
+        {
+          "id": "curiosity-record",
+          "cat": "Science & Space",
+          "region": "World",
+          "title": "Curiosity becomes the longest-working rover on Mars",
+          "summary": "NASA's rover reached its 5,112th Martian day on 23 December, one more than Opportunity managed. It landed in 2012 and is still exploring Gale Crater.",
+          "date": "2026-12-23",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+        }
       ]
     },
     {
@@ -103,17 +525,116 @@
       "label": "2026 highlights",
       "covers": "Earlier this year",
       "stories": [
-        {"id":"kakapo","cat":"Environment","region":"NZ","title":"Kākāpō numbers hit 325 after a record season","summary":"90 chicks survived to independence from 106 hatched, the biggest breeding season in the recovery programme's history. The population started at 51 in 1995.","date":"2026-09-01","source":"Department of Conservation","url":"https://www.doc.govt.nz/news/media-releases/2026-media-releases/kakapo-population-reaches-new-milestone/"},
-        {"id":"renewables","cat":"Environment","region":"NZ","title":"96.6% of New Zealand's power came from renewables","summary":"The September quarter set a record share, with geothermal, wind and solar each hitting quarterly highs. Gas generation fell 70% and emissions from electricity dropped 54%.","date":"2026-12-10","source":"MBIE","url":"https://www.mbie.govt.nz/about/news/renewable-electricity-share-hits-record-high"},
-        {"id":"capital-kiwi","cat":"Environment","region":"NZ","title":"Wellington's 250th wild kiwi is home","summary":"The community-led Capital Kiwi Project reached its goal of releasing 250 kiwi into the hills around the capital, where they had been absent for about a century.","date":"2026-04-30","source":"1News","url":"https://www.1news.co.nz/2026/04/30/wild-kiwi-hosted-at-parliament-for-the-first-time/"},
-        {"id":"te-ara-tupua","cat":"Community","region":"NZ","title":"Te Ara Tupua path draws a quarter of a million trips","summary":"The new walking and cycling link between Wellington and the Hutt Valley logged about 116,000 walkers and 134,000 cyclists in its first six months.","date":"2026-06-13","source":"The Spinoff","url":"https://thespinoff.co.nz/society/13-06-2026/review-te-ara-tupua-is-the-road-wellington-always-deserved"},
-        {"id":"rasonque","cat":"Health","region":"World","title":"First RAS-blocking pill approved for pancreatic cancer","summary":"Daraxonrasib (Rasonque) is the first drug to target RAS, the protein behind most pancreatic cancers. In its trial, median survival roughly doubled, from 6.7 to 13.2 months versus chemotherapy.","date":"2026-11-16","source":"AACR","url":"https://www.aacr.org/patients-caregivers/progress-against-cancer/fda-approves-daraxonrasib-as-first-ras-inhibitor-for-pancreatic-cancer/"},
-        {"id":"wildlife-crossing","cat":"Environment","region":"World","title":"The world's largest wildlife bridge opens","summary":"The Wallis Annenberg Wildlife Crossing near Los Angeles opened on 2 December over a 10-lane freeway, reconnecting the Santa Monica Mountains for mountain lions, deer and more.","date":"2026-12-02","source":"Euronews","url":"https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california"},
-        {"id":"pfas-rivers","cat":"Environment","region":"World","title":"'Forever chemicals' are falling in England's rivers","summary":"Levels of PFOS and PFOA in rivers dropped about 30% between 2016 and 2025, and PFOS in freshwater fish roughly halved, credited to bans and restrictions.","date":"2026-11-12","source":"GOV.UK","url":"https://www.gov.uk/government/news/new-report-shows-progress-in-cutting-levels-of-forever-chemicals-in-englands-rivers"},
-        {"id":"bepicolombo","cat":"Science & Space","region":"World","title":"Two spacecraft now orbit Mercury at once","summary":"After an eight-year journey, Europe and Japan's BepiColombo split into its two orbiters on 9 December, the first time two craft have circled the innermost planet together.","date":"2026-12-09","source":"ScienceDaily / ESA","url":"https://www.sciencedaily.com/releases/2026/12/261210215136.htm"},
-        {"id":"astra-robot","cat":"Science & Space","region":"World","title":"A robot builds a structure in orbit, no astronauts needed","summary":"Caltech's ASTRA robot assembled part of an antenna frame in low Earth orbit on its own, the first structure ever built autonomously in space.","date":"2026-11-09","source":"ScienceDaily / Caltech","url":"https://www.sciencedaily.com/releases/2026/11/261108233043.htm"},
-        {"id":"solar-synagogues","cat":"Community","region":"World","title":"Eight synagogues go solar for Hanukkah","summary":"The Jewish Solar Challenge awarded nearly $300,000 in grants to congregations in six US states, which expect to save about $96,000 a year on power.","date":"2026-12-03","source":"Good Good Good","url":"https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah"},
-        {"id":"us-roads","cat":"Health","region":"World","title":"US road deaths fall to the lowest rate since 2014","summary":"Deaths in the first half of 2026 fell 2.5% to 16,750 even though people drove more miles, putting the country on track for a fifth straight yearly decline.","date":"2026-11-10","source":"Reuters via SRN News","url":"https://srnnews.com/us-traffic-deaths-fall-in-first-half-of-2026-lowest-rate-since-2014/"}
+        {
+          "id": "kakapo",
+          "cat": "Environment",
+          "region": "NZ",
+          "title": "Kākāpō numbers hit 325 after a record season",
+          "summary": "90 chicks survived to independence from 106 hatched, the biggest breeding season in the recovery programme's history. The population started at 51 in 1995.",
+          "date": "2026-09-01",
+          "source": "Department of Conservation",
+          "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/kakapo-population-reaches-new-milestone/"
+        },
+        {
+          "id": "renewables",
+          "cat": "Environment",
+          "region": "NZ",
+          "title": "96.6% of New Zealand's power came from renewables",
+          "summary": "The September quarter set a record share, with geothermal, wind and solar each hitting quarterly highs. Gas generation fell 70% and emissions from electricity dropped 54%.",
+          "date": "2026-12-10",
+          "source": "MBIE",
+          "url": "https://www.mbie.govt.nz/about/news/renewable-electricity-share-hits-record-high"
+        },
+        {
+          "id": "capital-kiwi",
+          "cat": "Environment",
+          "region": "NZ",
+          "title": "Wellington's 250th wild kiwi is home",
+          "summary": "The community-led Capital Kiwi Project reached its goal of releasing 250 kiwi into the hills around the capital, where they had been absent for about a century.",
+          "date": "2026-04-30",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2026/04/30/wild-kiwi-hosted-at-parliament-for-the-first-time/"
+        },
+        {
+          "id": "te-ara-tupua",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Te Ara Tupua path draws a quarter of a million trips",
+          "summary": "The new walking and cycling link between Wellington and the Hutt Valley logged about 116,000 walkers and 134,000 cyclists in its first six months.",
+          "date": "2026-06-13",
+          "source": "The Spinoff",
+          "url": "https://thespinoff.co.nz/society/13-06-2026/review-te-ara-tupua-is-the-road-wellington-always-deserved"
+        },
+        {
+          "id": "rasonque",
+          "cat": "Health",
+          "region": "World",
+          "title": "First RAS-blocking pill approved for pancreatic cancer",
+          "summary": "Daraxonrasib (Rasonque) is the first drug to target RAS, the protein behind most pancreatic cancers. In its trial, median survival roughly doubled, from 6.7 to 13.2 months versus chemotherapy.",
+          "date": "2026-11-16",
+          "source": "AACR",
+          "url": "https://www.aacr.org/patients-caregivers/progress-against-cancer/fda-approves-daraxonrasib-as-first-ras-inhibitor-for-pancreatic-cancer/"
+        },
+        {
+          "id": "wildlife-crossing",
+          "cat": "Environment",
+          "region": "World",
+          "title": "The world's largest wildlife bridge opens",
+          "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles opened on 2 December over a 10-lane freeway, reconnecting the Santa Monica Mountains for mountain lions, deer and more.",
+          "date": "2026-12-02",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california"
+        },
+        {
+          "id": "pfas-rivers",
+          "cat": "Environment",
+          "region": "World",
+          "title": "'Forever chemicals' are falling in England's rivers",
+          "summary": "Levels of PFOS and PFOA in rivers dropped about 30% between 2016 and 2025, and PFOS in freshwater fish roughly halved, credited to bans and restrictions.",
+          "date": "2026-11-12",
+          "source": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/new-report-shows-progress-in-cutting-levels-of-forever-chemicals-in-englands-rivers"
+        },
+        {
+          "id": "bepicolombo",
+          "cat": "Science & Space",
+          "region": "World",
+          "title": "Two spacecraft now orbit Mercury at once",
+          "summary": "After an eight-year journey, Europe and Japan's BepiColombo split into its two orbiters on 9 December, the first time two craft have circled the innermost planet together.",
+          "date": "2026-12-09",
+          "source": "ScienceDaily / ESA",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
+        },
+        {
+          "id": "astra-robot",
+          "cat": "Science & Space",
+          "region": "World",
+          "title": "A robot builds a structure in orbit, no astronauts needed",
+          "summary": "Caltech's ASTRA robot assembled part of an antenna frame in low Earth orbit on its own, the first structure ever built autonomously in space.",
+          "date": "2026-11-09",
+          "source": "ScienceDaily / Caltech",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261108233043.htm"
+        },
+        {
+          "id": "solar-synagogues",
+          "cat": "Community",
+          "region": "World",
+          "title": "Eight synagogues go solar for Hanukkah",
+          "summary": "The Jewish Solar Challenge awarded nearly $300,000 in grants to congregations in six US states, which expect to save about $96,000 a year on power.",
+          "date": "2026-12-03",
+          "source": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah"
+        },
+        {
+          "id": "us-roads",
+          "cat": "Health",
+          "region": "World",
+          "title": "US road deaths fall to the lowest rate since 2014",
+          "summary": "Deaths in the first half of 2026 fell 2.5% to 16,750 even though people drove more miles, putting the country on track for a fifth straight yearly decline.",
+          "date": "2026-11-10",
+          "source": "Reuters via SRN News",
+          "url": "https://srnnews.com/us-traffic-deaths-fall-in-first-half-of-2026-lowest-rate-since-2014/"
+        }
       ]
     }
   ]
