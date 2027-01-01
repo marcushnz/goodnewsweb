@@ -1,6 +1,93 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "editions": [
+    {
+      "id": "2027-01-02",
+      "label": "2 Jan",
+      "covers": "30 Dec – 2 Jan",
+      "stories": [
+        {
+          "id": "rore-stafford-honour",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Kaumātua behind a landmark land claim is honoured",
+          "summary": "Rore Stafford, who registered the Nelson Tenths claim in 1986 and saw it resolved with the Crown in December 2025, is now a Companion of the New Zealand Order of Merit. He has also chaired a Maniapoto marae trust for more than 25 years.",
+          "date": "2027-01-02",
+          "source": "Te Ao Māori News",
+          "url": "https://teaonews.co.nz/2027/01/02/rore-stafford-recognised-in-new-year-honours"
+        },
+        {
+          "id": "maraenui-fishing-fundraiser",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "A day of fishing raises $30,000 for a coastal kura",
+          "summary": "More than 500 anglers from around the country joined the annual competition at Maraenui, on the Te Whānau-ā-Apanui coast. The money goes towards learning programmes at Te Kura Mana Māori o Maraenui.",
+          "date": "2027-01-01",
+          "source": "Te Ao Māori News",
+          "url": "https://www.teaonews.co.nz/2027/01/01/more-than-a-catch-30000-raised-for-maraenui-tamariki/"
+        },
+        {
+          "id": "uk-smokefree-generation",
+          "cat": "Health",
+          "region": "World",
+          "title": "UK law aims for a smoke-free generation",
+          "summary": "From New Year's Day, tobacco can never legally be sold in the UK to anyone born after 2008. The law passed with cross-party support, and smoking there has already fallen by about two-thirds since the 1970s.",
+          "date": "2027-01-01",
+          "source": "1News",
+          "url": "https://www.1news.co.nz/2027/01/01/uk-enacts-groundbreaking-law-to-create-a-smoke-free-generation/"
+        },
+        {
+          "id": "loch-insh-dip",
+          "cat": "Community",
+          "region": "World",
+          "title": "Chilly New Year dip in a Scottish loch raises £1,250",
+          "summary": "A big crowd of swimmers, whole families among them, took to Loch Insh in the Highlands on New Year's Day. Their annual plunge raised the money for the charity Lucky2BHere.",
+          "date": "2027-01-01",
+          "source": "Strathspey Herald",
+          "url": "https://www.strathspey-herald.co.uk/news/brave-badenoch-bathers-make-a-splash-for-2027-453951/"
+        },
+        {
+          "id": "invercargill-duckling-rescue",
+          "cat": "Community",
+          "region": "NZ",
+          "title": "Firefighters scoop ducklings and their mum from a pool",
+          "summary": "An Invercargill crew helping with the West Melton fire in Canterbury took time out for a much smaller rescue. They used a makeshift net to lift the duck family to safety.",
+          "date": "2026-12-31",
+          "source": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/news/southland/west-melton-fire-mum-and-ducklings-safe-thanks-to-invercargill-crew-nu0rhagg"
+        },
+        {
+          "id": "siphonops-maria",
+          "cat": "Science & Space",
+          "region": "World",
+          "title": "New burrowing amphibian named after a forest planter",
+          "summary": "Brazilian scientists have described Siphonops maria, a limbless amphibian that had been mislabelled in museum collections. Its name honours Maria, one of 11 enslaved people who planted more than 100,000 trees in Rio's Tijuca Forest in the 1800s.",
+          "date": "2026-12-31",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
+        },
+        {
+          "id": "tree-rings-photosynthesis",
+          "cat": "Environment",
+          "region": "World",
+          "title": "Trees are taking in about 25% more carbon dioxide than in 1901",
+          "summary": "Tree rings from 144 species in about 500 forests show photosynthesis has risen markedly over the past century. The researchers caution that this doesn't always mean faster growth or more carbon stored, but it should help improve climate models.",
+          "date": "2026-12-31",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/"
+        },
+        {
+          "id": "resolutions-stick",
+          "cat": "Health",
+          "region": "World",
+          "title": "New Year's resolutions stick more often than you might think",
+          "summary": "In a year-long Swedish-led study, about 59% of people were still fully or partly keeping their resolution in December. Starting a new habit worked slightly better than trying to stop an old one.",
+          "date": "2026-12-30",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+        }
+      ]
+    },
     {
       "id": "2027-01-01",
       "label": "1 Jan",
@@ -440,83 +527,6 @@
           "date": "2026-12-24",
           "source": "WGME",
           "url": "https://wgme.com/news/nation-world/rare-hippo-born-days-before-christmas-at-virginia-zoo"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26",
-      "label": "26 Dec",
-      "covers": "23–25 Dec",
-      "stories": [
-        {
-          "id": "whanganui-awa-educator",
-          "cat": "Environment",
-          "region": "NZ",
-          "title": "Young Whanganui educator honoured for her work on local waterways",
-          "summary": "Timara Wallace, 24, has won a Taranaki Regional Council environmental award for improving water quality. Her work has included river monitoring, wānanga and time with kura across Ngā Rauru Kītahi.",
-          "date": "2026-12-25",
-          "source": "Te Ao Māori News",
-          "url": "https://www.teaonews.co.nz/2026/12/25/the-whanganui-wahine-inspiring-rangatahi-to-care-for-their-awa/"
-        },
-        {
-          "id": "otara-block-lights",
-          "cat": "Community",
-          "region": "NZ",
-          "title": "Ōtara neighbours turn their streets into a free Christmas light show",
-          "summary": "What began with neighbours around Cooper Crescent now covers several streets, with home-made displays and front-yard food stalls. This year it drew visitors from as far away as Pukekohe.",
-          "date": "2026-12-25",
-          "source": "1News",
-          "url": "https://www.1news.co.nz/2026/12/25/otara-flavour-christmas-lights-up-in-south-auckland/"
-        },
-        {
-          "id": "kaihu-river-rangatahi",
-          "cat": "Environment",
-          "region": "NZ",
-          "title": "Northland rangatahi help bring the Kaihu River back to health",
-          "summary": "A youth-focused project backed by a $20,000 Foundation North grant involves more than 3,600 native plants and seven wānanga. Young people are learning to read the river's health and spot the places that need restoring.",
-          "date": "2026-12-23",
-          "source": "Te Ao Māori News",
-          "url": "https://www.teaonews.co.nz/2026/12/23/northland-rangatahi-receive-20000-grant-to-help-restore-the-kaihu-river/"
-        },
-        {
-          "id": "seoul-otters",
-          "cat": "Environment",
-          "region": "World",
-          "title": "Otters are thriving again in the heart of Seoul",
-          "summary": "Eurasian otters vanished from the city's stretch of the Han River in the 1980s, and just one was recorded in 2016. After years of swapping concrete banks for natural ones, this year's count found 27.",
-          "date": "2026-12-24",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"
-        },
-        {
-          "id": "nicu-twins-home",
-          "cat": "Health",
-          "region": "World",
-          "title": "Twins born at 23 weeks share their first Christmas at home",
-          "summary": "The Texas brothers each weighed about 700 grams at birth, and one spent 509 days in intensive care before going home in May. They turn two on 27 December.",
-          "date": "2026-12-24",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"
-        },
-        {
-          "id": "ancient-trees-app",
-          "cat": "Community",
-          "region": "World",
-          "title": "An app for finding remarkable old trees near you",
-          "summary": "A designer had the idea while walking through Lisbon, and people in dozens of countries have since added thousands of trees. The map points you to ancient or quirky ones worth going out of your way for.",
-          "date": "2026-12-24",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/"
-        },
-        {
-          "id": "curiosity-record",
-          "cat": "Science & Space",
-          "region": "World",
-          "title": "Curiosity becomes the longest-working rover on Mars",
-          "summary": "NASA's rover reached its 5,112th Martian day on 23 December, one more than Opportunity managed. It landed in 2012 and is still exploring Gale Crater.",
-          "date": "2026-12-23",
-          "source": "NASA",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
         }
       ]
     },
